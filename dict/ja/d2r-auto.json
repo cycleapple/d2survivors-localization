@@ -761,6 +761,7 @@
  "Calling": "叫ぶ",
  "Camphor": "樟脳の香る",
  "CANCEL": "キャンセル",
+ "DISMISS": "解雇",
  "Cancel": "キャンセル",
  "Cannot Be Frozen": "凍結しなくなる",
  "Cantor Trophy": "キャンター・トロフィー",
@@ -8878,5 +8879,11 @@
  "Bolts": "ボルト",
  "SIGN IN": "ログイン",
  "Undo": "取消",
- "Confirm": "確認"
+ "Confirm": "確認",
+ "Charged Essence of Hatred": "蓄積した憎悪のエッセンス",
+ "Festering Essence of Destruction": "煮えたぎる破壊のエッセンス",
+ "Tools of the Trade": "商売道具",
+ "Unique": "ユニーク",
+ "Rare": "レア",
+ "COPY": "コピー"
 }

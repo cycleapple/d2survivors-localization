@@ -763,6 +763,7 @@
  "Calling": "呼喊",
  "Camphor": "樟木",
  "CANCEL": "取消",
+ "DISMISS": "解散",
  "Cancel": "取消",
  "Cannot Be Frozen": "无法被冻结",
  "Cantor Trophy": "领唱者法器",
@@ -9166,5 +9167,12 @@
  "Bolts": "弩矢",
  "SIGN IN": "登录",
  "Undo": "撤销",
- "Confirm": "确认"
+ "Confirm": "确认",
+ "Charged Essence of Hatred": "充能的憎恨精华",
+ "Festering Essence of Destruction": "腐烂的毁灭精华",
+ "Tools of the Trade": "交易的工具",
+ "Unique": "暗金",
+ "Rare": "稀有",
+ "Infernal": "地狱",
+ "COPY": "复制"
 }
