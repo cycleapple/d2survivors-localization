@@ -1,0 +1,10 @@
+{
+ "Charsi no longer keeps your crafted item waiting after The Smith falls": "После гибели Кузнеца Чарси больше не заставляет ждать созданный предмет",
+ "The portals where The Smith falls in Tools of the Trade no longer open inside a lava pool": "В \"Инструментах мастера\" порталы на месте гибели Кузнеца больше не открываются в луже лавы",
+ "Once The Smith falls, the Esc menu no longer says leaving loses your crafted item": "После гибели Кузнеца меню Esc больше не предупреждает, что при выходе созданный предмет будет потерян",
+ "In Tools of the Trade, the fourth card of a pick can now be chosen": "В \"Инструментах мастера\" теперь можно выбрать и четвертую карту в выборе",
+ "With a mouse, the I and II tabs over the left skill button now show which weapon set is on, once set II holds something": "При игре мышью вкладки I и II над левой кнопкой умения теперь показывают активный набор оружия, если в наборе II что-то есть",
+ "In Tools of the Trade, the handicaps you took are now listed under the item, not among its own lines": "В \"Инструментах мастера\" взятые штрафы теперь показываются под предметом, а не среди его собственных свойств",
+ "The Siege and The Infernal Siege no longer have a leaderboard, so the boards are the Terror tiers' and Hardcore's": "У Осады и Адской осады больше нет таблицы рекордов: остались таблицы ступеней Ужаса и героического режима",
+ "In The Siege, a skill or passive boon card now shows what it does when you hover it, or hold it on a touch screen": "В Осаде карта дара умения или пассивного умения теперь показывает свое действие при наведении курсора или долгом нажатии на сенсорном экране"
+}

@@ -1,0 +1,10 @@
+{
+ "Charsi no longer keeps your crafted item waiting after The Smith falls": "鐵匠倒下後，恰西不再讓你打造的物品一直等著",
+ "The portals where The Smith falls in Tools of the Trade no longer open inside a lava pool": "在工欲善其事中，鐵匠倒下處的傳送門不再開在熔岩池裡",
+ "Once The Smith falls, the Esc menu no longer says leaving loses your crafted item": "鐵匠倒下後，Esc選單不再提示離開會失去你打造的物品",
+ "In Tools of the Trade, the fourth card of a pick can now be chosen": "在工欲善其事中，現在可以選擇每次選取的第四張卡片",
+ "With a mouse, the I and II tabs over the left skill button now show which weapon set is on, once set II holds something": "使用滑鼠時，只要武器組 II 有裝備，左側技能按鈕上方的 I、II 分頁現在會顯示目前使用的武器組",
+ "In Tools of the Trade, the handicaps you took are now listed under the item, not among its own lines": "在工欲善其事中，你承受的負面效果現在列在物品下方，不再混在物品本身的屬性之間",
+ "The Siege and The Infernal Siege no longer have a leaderboard, so the boards are the Terror tiers' and Hardcore's": "圍城與煉獄圍城不再有排行榜，排行榜只剩恐懼階與專家級",
+ "In The Siege, a skill or passive boon card now shows what it does when you hover it, or hold it on a touch screen": "圍城中，將滑鼠移到技能或被動恩賜卡片上（觸控螢幕則長按），現在會顯示它的效果"
+}
