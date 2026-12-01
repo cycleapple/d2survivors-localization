@@ -2,6 +2,178 @@
   "schema": 1,
   "entries": [
     {
+      "version": "20261201-0015",
+      "date": "2026-12-01",
+      "kind": "game-fix",
+      "announce": true,
+      "summary": {
+        "zh-TW": "已支援桌面版遊戲 2026.1130.3（新增 30 條更新說明譯文）",
+        "zh-CN": "已支持桌面版游戏 2026.1130.3（新增 30 条更新说明译文）",
+        "en": "Now supports desktop game 2026.1130.3 (30 new patch-note strings)",
+        "ja": "デスクトップ版ゲーム 2026.1130.3 に対応しました（更新内容の新しい文字列 30 件）",
+        "de": "Unterstützt jetzt die Desktop-Version 2026.1130.3 (30 neue Texte in den Patchnotes)",
+        "fr": "Prise en charge de la version bureau 2026.1130.3 (30 nouveaux textes de notes de mise à jour)",
+        "ru": "Поддерживается настольная версия игры 2026.1130.3 (30 новых строк в описании обновления)",
+        "pl": "Obsługa wersji desktopowej gry 2026.1130.3 (30 nowych tekstów w opisie zmian)"
+      },
+      "game": {
+        "desktop": "2026.1130.3"
+      },
+      "launcher": "1.0.9",
+      "languages": [
+        {
+          "id": "zh-TW",
+          "status": "available",
+          "entries": 15191,
+          "added": 30,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "zh-CN",
+          "status": "available",
+          "entries": 15190,
+          "added": 30,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ja",
+          "status": "available",
+          "entries": 15196,
+          "added": 30,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "de",
+          "status": "available",
+          "entries": 15230,
+          "added": 30,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "fr",
+          "status": "available",
+          "entries": 15239,
+          "added": 30,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ru",
+          "status": "available",
+          "entries": 15278,
+          "added": 30,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "pl",
+          "status": "available",
+          "entries": 15268,
+          "added": 30,
+          "changed": 0,
+          "removed": 0
+        }
+      ],
+      "gameNotes": {
+        "version": "2026.1130.3",
+        "at": "2026-11-30T22:24:38.471Z",
+        "lines": {
+          "zh-TW": [
+            "恰西的工欲善其事現在也能打造戒指與護身符，和其他底材一樣最多有六條屬性",
+            "恐懼階中整局都會再次掉落物品與金幣，來自怪物、精英怪物的寶箱與桶子，寶藏竊賊也會再次出現",
+            "恐懼階的章節首領再次掉落兩件物品與一堆金幣，持有鑰匙的怪物掉落鑰匙的機率也與圍城相同",
+            "圍城的章節首領會像所達到階數的恐懼階首領一樣，掉落燃燒的恐懼精華與拉蘇克精華",
+            "恐懼階或圍城掉落的任何物品，旁邊偶爾會一起掉落燃燒的恐懼精華",
+            "圍城中每局第一次選擇恩賜時，會有「自動選擇」按鈕，開啟後之後的每張卡片都會替你選好，適合放置遊玩",
+            "擁有大量 +技能 時，無形武器或傷害咒符不再降低你的傷害",
+            "正當贏得的線上工欲善其事不再遭到拒絕，打造的物品也不會被收回",
+            "在工欲善其事中擊倒鐵匠後，即使旁邊有掉落物，回城的藍色傳送門現在也能使用"
+          ],
+          "zh-CN": [
+            "恰西的交易的工具现在也能打造戒指与护符，和其他底材一样最多有六条属性",
+            "恐惧阶中整局都会再次掉落物品与金币，来自怪物、精英怪物的宝箱与桶，宝藏窃贼也会再次出现",
+            "恐惧阶的幕首领再次掉落两件物品与一堆金币，持有钥匙的怪物掉落钥匙的几率也与围城相同",
+            "围城的幕首领会像所达到阶数的恐惧阶首领一样，掉落燃烧的恐惧精华与拉苏克精华",
+            "恐惧阶或围城掉落的任何物品，旁边偶尔会一起掉落燃烧的恐惧精华",
+            "围城中每局第一次选择恩赐时，会有“自动选择”按钮，开启后之后的每张卡片都会替你选好，适合挂机游玩",
+            "拥有大量 +技能 时，无形武器或伤害神符不再降低你的伤害",
+            "正当赢得的在线交易的工具不再被拒绝，打造的物品也不会被收回",
+            "在交易的工具中击倒铁匠后，即使旁边有掉落物，回城的蓝色传送门现在也能使用"
+          ],
+          "en": [
+            "Charsi's Tools of the Trade now crafts rings and amulets too, with up to six lines like any other base",
+            "Terror tiers drop items and gold all run again, from monsters, elites' chests and barrels, and the treasure thief comes there again",
+            "A Terror tier's act boss drops two items and a pile of gold again, and key holders drop their keys as often as in The Siege",
+            "The Siege's act bosses drop Burning Essences of Terror and Larzuk's Essence as a Terror tier's boss does at the tier reached",
+            "Any item a Terror tier or The Siege drops may now and then bring a Burning Essence of Terror beside it",
+            "The Siege's first boon pick of a run has an Auto-pick button that picks every card for you after it, for idle play",
+            "With many +skills, an ethereal weapon or a damage charm no longer lowers your damage",
+            "An honest online Tools of the Trade win is no longer refused, nor its crafted item taken back",
+            "After The Smith falls in Tools of the Trade, the blue portal back to town now works even with loot lying next to it"
+          ],
+          "ja": [
+            "チャルシの「商売道具」で指輪とアミュレットも製作できるようになり、他のベースアイテムと同じく効果は最大6行です",
+            "恐怖の段階で、ラン全体を通じて再びモンスター、エリートの宝箱、樽からアイテムとゴールドが落ちるようになり、財宝盗賊も再び現れます",
+            "恐怖の段階の章ボスが再びアイテム2個とゴールドの山を落とすようになり、鍵を持つモンスターは包囲戦と同じ確率で鍵を落とします",
+            "包囲戦の章ボスが、到達した段階の恐怖の段階のボスと同じように、燃え盛る恐怖のエッセンスとラルザックのエッセンスを落とすようになりました",
+            "恐怖の段階や包囲戦で落ちるアイテムの横に、ときどき燃え盛る恐怖のエッセンスが一緒に落ちるようになりました",
+            "包囲戦のランで最初の恩恵選択に「自動選択」ボタンが追加され、オンにするとそれ以降のカードをすべて代わりに選んでくれるので、放置プレイができます",
+            "+スキルが多いときに、イシリアルの武器やダメージの護符でダメージが下がらなくなりました",
+            "オンラインの「商売道具」で正当に勝利しても拒否されなくなり、製作したアイテムが回収されることもなくなりました",
+            "「商売道具」で穢れた鍛冶師が倒れた後、すぐ横にアイテムが落ちていても町へ戻る青いポータルが使えるようになりました"
+          ],
+          "de": [
+            "Charsis \"Das richtige Werkzeug\" fertigt jetzt auch Ringe und Amulette, mit bis zu sechs Zeilen wie jede andere Basis",
+            "Schreckensstufen lassen wieder den ganzen Durchgang über Gegenstände und Gold fallen, von Monstern, Truhen von Elitemonstern und Fässern, und der Schatzdieb kommt dort wieder",
+            "Der Aktboss einer Schreckensstufe lässt wieder zwei Gegenstände und einen Haufen Gold fallen, und Schlüsselträger lassen ihre Schlüssel so oft fallen wie in der Belagerung",
+            "Die Aktbosse der Belagerung lassen Brennende Essenzen des Schreckens und Larzuks Essenz fallen wie der Boss einer Schreckensstufe auf der erreichten Stufe",
+            "Jeder Gegenstand, den eine Schreckensstufe oder die Belagerung fallen lässt, kann ab und zu eine Brennende Essenz des Schreckens neben sich mitbringen",
+            "Die erste Segenswahl eines Durchgangs in der Belagerung hat einen Auto-Wahl-Button, der danach jede Karte für dich wählt, für Idle-Spiel",
+            "Mit vielen +Fertigkeiten senken eine ätherische Waffe oder ein Schadenszauber deinen Schaden nicht mehr",
+            "Ein ehrlicher Online-Sieg in \"Das richtige Werkzeug\" wird nicht mehr abgelehnt, und der gefertigte Gegenstand wird nicht mehr zurückgenommen",
+            "Nach dem Fall des Schmieds in \"Das richtige Werkzeug\" funktioniert das blaue Portal zurück in die Stadt jetzt auch, wenn Beute direkt daneben liegt"
+          ],
+          "fr": [
+            "Outils du métier de Charsi fabrique désormais aussi des anneaux et des amulettes, avec jusqu’à six lignes comme toute autre base",
+            "Les paliers de Terreur font de nouveau tomber objets et or toute la partie, des monstres, des coffres d’élites et des tonneaux, et le Voleur de trésor y revient",
+            "Le boss d’acte d’un palier de Terreur laisse de nouveau tomber deux objets et un tas d’or, et les porteurs de clés laissent tomber leurs clés aussi souvent que dans le Siège",
+            "Les boss d’acte du Siège laissent tomber des Essences brûlantes de terreur et l’Essence de Larzuk comme le boss d’un palier de Terreur au palier atteint",
+            "Tout objet tombé dans un palier de Terreur ou dans le Siège peut parfois s’accompagner d’une Essence brûlante de terreur",
+            "Le premier choix de faveur d’une partie du Siège a un bouton Choix auto qui choisit ensuite chaque carte pour vous, pour jouer en idle",
+            "Avec beaucoup de +compétences, une arme éthérée ou un charme de dégâts ne réduit plus vos dégâts",
+            "Une victoire honnête en ligne dans Outils du métier n’est plus refusée, et son objet fabriqué n’est plus repris",
+            "Après la chute du Forgeron dans Outils du métier, le portail bleu de retour en ville fonctionne désormais même avec du butin juste à côté"
+          ],
+          "ru": [
+            "\"Инструменты мастера\" у Чарси теперь создают и кольца с амулетами, с шестью свойствами максимум, как любая другая основа",
+            "На ступенях Ужаса снова весь забег выпадают предметы и золото из монстров, сундуков элитных монстров и бочек, и туда снова приходит Вор сокровищ",
+            "Босс акта на ступени Ужаса снова роняет два предмета и кучу золота, а хранители ключей роняют ключи так же часто, как в Осаде",
+            "Боссы актов в Осаде роняют Обжигающие сущности Ужаса и Эссенцию Ларзука так же, как босс ступени Ужаса на достигнутой ступени",
+            "Рядом с любым предметом, выпавшим на ступени Ужаса или в Осаде, иногда может выпасть Обжигающая сущность Ужаса",
+            "При первом выборе дара в забеге в Осаде есть кнопка \"Автовыбор\", которая затем выбирает за вас каждую карту — для игры в режиме ожидания",
+            "При большом количестве + к умениям бесплотное оружие или оберег урона больше не снижают ваш урон",
+            "Честная онлайн-победа в \"Инструментах мастера\" больше не отклоняется, а созданный предмет больше не забирается",
+            "После гибели Кузнеца в \"Инструментах мастера\" синий портал в город теперь работает, даже если рядом лежит добыча"
+          ],
+          "pl": [
+            "Narzędzia pracy u Charsi wytwarzają teraz także pierścienie i amulety, z maksymalnie sześcioma właściwościami jak każda inna baza",
+            "Stopnie Grozy znów przez całe podejście dają przedmioty i złoto z potworów, skrzyń elit i beczek, a Złodziej Skarbów znów się tam pojawia",
+            "Boss aktu na stopniu Grozy znów upuszcza dwa przedmioty i stos złota, a strażnicy kluczy upuszczają klucze tak często jak w Oblężeniu",
+            "Bossowie aktów w Oblężeniu upuszczają Płonące Esencje Grozy i Esencję Larzuka tak jak boss stopnia Grozy na osiągniętym stopniu",
+            "Każdy przedmiot upuszczony na stopniu Grozy lub w Oblężeniu może od czasu do czasu przynieść obok siebie Płonącą Esencję Grozy",
+            "Pierwszy wybór daru w podejściu w Oblężeniu ma przycisk Auto-wybór, który potem wybiera za ciebie każdą kartę, do gry w trybie idle",
+            "Przy wielu +umiejętnościach eteryczna broń lub talizman obrażeń nie obniżają już twoich obrażeń",
+            "Uczciwe zwycięstwo online w Narzędziach pracy nie jest już odrzucane, a wytworzony przedmiot nie jest już odbierany",
+            "Po upadku Kowala w Narzędziach pracy niebieski portal do miasta działa teraz nawet wtedy, gdy obok leżą łupy"
+          ]
+        }
+      }
+    },
+    {
       "version": "20261130-1514",
       "date": "2026-11-30",
       "kind": "game-fix",
@@ -8346,75 +8518,6 @@
           "entries": 12704,
           "added": 12704,
           "changed": 0,
-          "removed": 0
-        }
-      ]
-    },
-    {
-      "version": "20261027-1324",
-      "date": "2026-10-27",
-      "kind": "translation",
-      "announce": false,
-      "summary": {
-        "zh-TW": "俄文修正 562 條；更新修改規則",
-        "zh-CN": "俄文修正 562 条；更新修改规则",
-        "en": "Russian: 562 fixed; Updated patch rules",
-        "ja": "ロシア語：562 件を修正／パッチルールを更新",
-        "de": "Russisch: 562 korrigiert; Patch-Regeln aktualisiert",
-        "fr": "Russe : 562 corrections ; Règles de patch mises à jour",
-        "ru": "Русский: исправлено 562; Обновлены правила патча",
-        "pl": "Rosyjski: poprawiono 562; Zaktualizowano reguły łatki"
-      },
-      "game": {
-        "desktop": "2026.1027.1"
-      },
-      "languages": [
-        {
-          "id": "zh-TW",
-          "status": "available",
-          "entries": 12758,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "zh-CN",
-          "status": "beta",
-          "entries": 12753,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ja",
-          "status": "beta",
-          "entries": 12755,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "de",
-          "status": "beta",
-          "entries": 12704,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "fr",
-          "status": "beta",
-          "entries": 12704,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ru",
-          "status": "beta",
-          "entries": 12704,
-          "added": 0,
-          "changed": 562,
           "removed": 0
         }
       ]
