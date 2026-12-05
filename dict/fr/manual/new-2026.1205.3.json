@@ -1,0 +1,11 @@
+{
+ "ONLINE UPDATE IN *": "MISE À JOUR EN LIGNE DANS {0}",
+ "ONLINE IS UPDATING · back at about *": "MISE À JOUR EN LIGNE · RETOUR VERS {0}",
+ "ONLINE IS UPDATING · back in a few minutes": "MISE À JOUR EN LIGNE · RETOUR DANS QUELQUES MINUTES",
+ "Your Tools of the Trade craft now keeps its item and the essences spent on it when online play updates mid-run": "Votre fabrication dans Outils du métier conserve désormais son objet et les essences dépensées quand le jeu en ligne est mis à jour en pleine partie",
+ "The desktop app's setup no longer hangs as it opens, so a first install can find your Diablo II again": "La configuration de l’application de bureau ne se bloque plus à l’ouverture : une première installation retrouve à nouveau votre Diablo II",
+ "You now see a countdown on every screen when online play is about to update": "Un compte à rebours s’affiche désormais sur chaque écran quand le jeu en ligne est sur le point d’être mis à jour",
+ "Clicking a portal at a run's end now opens it, even when item names or hidden loot lie over it": "Cliquer sur un portail à la fin d’une partie l’ouvre désormais, même quand des noms d’objets ou du butin caché le recouvrent",
+ "With all ten shards of the Shattered Light, Tyrael now waits after Baal in a Terror tier too": "Avec les dix éclats de la Lumière brisée, Tyraël attend désormais aussi après Baal dans un palier de Terreur",
+ "Taking a Siege's portal out of Tristram no longer leaves Tristram's walls and ground over the next act": "Quitter Tristram par le portail d’un Siège ne laisse plus les murs et le sol de Tristram sur l’acte suivant"
+}

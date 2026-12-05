@@ -1,0 +1,11 @@
+{
+ "ONLINE UPDATE IN *": "在线更新倒计时 {0}",
+ "ONLINE IS UPDATING · back at about *": "在线更新中 · 预计于{0}左右恢复",
+ "ONLINE IS UPDATING · back in a few minutes": "在线更新中 · 几分钟后恢复",
+ "Your Tools of the Trade craft now keeps its item and the essences spent on it when online play updates mid-run": "在交易的工具中打造时，即使在线游戏在一局进行中更新，现在也会保留物品与已花费的精华",
+ "The desktop app's setup no longer hangs as it opens, so a first install can find your Diablo II again": "桌面版的设置界面打开时不再卡住，首次安装时又能找到你的《暗黑破坏神 II》了",
+ "You now see a countdown on every screen when online play is about to update": "在线游戏即将更新时，现在每个界面都会显示倒计时",
+ "Clicking a portal at a run's end now opens it, even when item names or hidden loot lie over it": "一局结束时点击传送门现在就能打开，即使上面盖着物品名称或隐藏的战利品也一样",
+ "With all ten shards of the Shattered Light, Tyrael now waits after Baal in a Terror tier too": "集齐破碎之光的全部十块碎片后，现在在恐惧阶击败巴尔后泰瑞尔也会等着你",
+ "Taking a Siege's portal out of Tristram no longer leaves Tristram's walls and ground over the next act": "经由围城的传送门离开崔斯特姆后，崔斯特姆的墙壁与地面不再残留在下一幕"
+}
