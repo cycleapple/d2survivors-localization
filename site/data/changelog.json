@@ -2,6 +2,154 @@
   "schema": 1,
   "entries": [
     {
+      "version": "20261205-1215",
+      "date": "2026-12-05",
+      "kind": "game-fix",
+      "announce": true,
+      "summary": {
+        "zh-TW": "已支援桌面版遊戲 2026.1205.1（新增 49 條譯文）",
+        "zh-CN": "已支持桌面版游戏 2026.1205.1（新增 49 条译文）",
+        "en": "Supports desktop game version 2026.1205.1 (49 new strings translated)",
+        "ja": "デスクトップ版ゲーム 2026.1205.1 に対応しました（新しい文字列 49 件を翻訳）",
+        "de": "Unterstützt die Desktop-Version 2026.1205.1 des Spiels (49 neue Texte übersetzt)",
+        "fr": "Prise en charge de la version bureau 2026.1205.1 du jeu (49 nouveaux textes traduits)",
+        "ru": "Поддерживается версия игры для ПК 2026.1205.1 (переведено 49 новых строк)",
+        "pl": "Obsługa wersji gry na komputery 2026.1205.1 (przetłumaczono 49 nowych tekstów)"
+      },
+      "game": {
+        "desktop": "2026.1205.1"
+      },
+      "launcher": "1.0.9",
+      "languages": [
+        {
+          "id": "zh-TW",
+          "status": "available",
+          "entries": 15308,
+          "added": 49,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "zh-CN",
+          "status": "available",
+          "entries": 15307,
+          "added": 49,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ja",
+          "status": "available",
+          "entries": 15313,
+          "added": 49,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "de",
+          "status": "available",
+          "entries": 15347,
+          "added": 49,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "fr",
+          "status": "available",
+          "entries": 15356,
+          "added": 49,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ru",
+          "status": "available",
+          "entries": 15395,
+          "added": 49,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "pl",
+          "status": "available",
+          "entries": 15385,
+          "added": 49,
+          "changed": 0,
+          "removed": 0
+        }
+      ],
+      "gameNotes": {
+        "version": "2026.1205.1",
+        "at": "2026-12-05T09:44:17.615Z",
+        "lines": {
+          "zh-TW": [
+            "12月6日至1月1日，聖誕節來到俠盜營地：雪花飄落，傳送平台旁點亮一棵聖誕樹",
+            "活動期間，坎卜斯每局可能出現一次，擊殺他可以奪回他從俠盜們那裡偷走的12份禮物之一",
+            "把12份禮物全部帶到營地的聖誕樹，就能獲得坎卜斯之角，一頂所有技能 +3 的獨特頭盔",
+            "每天點一次聖誕樹可以領一份免費禮物，例如燃燒的恐懼精華、稀有珠寶、技能咒符或喬丹之石",
+            "活動期間可以向卡夏雇用新傭兵冰霜牢騷鬼，雇用後活動結束也會留下來",
+            "恰西的熔爐的復原與清除現在會立即生效，淬鍊後或兩次點擊之間不必再等半秒"
+          ],
+          "zh-CN": [
+            "12月6日至1月1日，圣诞节来到流亡者营地：雪花飘落，传送点旁点亮一棵圣诞树",
+            "活动期间，坎卜斯每局可能出现一次，击杀他可以夺回他从流亡者们那里偷走的12份礼物之一",
+            "把12份礼物全部带到营地的圣诞树，就能获得坎卜斯之角，一顶所有技能 +3 的暗金头盔",
+            "每天点一次圣诞树可以领一份免费礼物，例如燃烧的恐惧精华、稀有珠宝、技能神符或乔丹之石",
+            "活动期间可以向卡夏雇用新佣兵冰霜牢骚鬼，雇用后活动结束也会留下来",
+            "恰西的熔炉的撤销与清除现在会立即生效，淬火后或两次点击之间不必再等半秒"
+          ],
+          "en": [
+            "Christmas comes to the Rogue Encampment from 6 December to 1 January, with falling snow and a lit tree by the waypoint",
+            "During the event Krampus can attack once in each run, and killing him gets back one of the 12 presents he stole from the Rogues",
+            "Bring all 12 presents to the Christmas tree in camp to get Krampus's Horns, a unique helm with +3 to All Skills",
+            "Click the Christmas tree once a day for a free present, like Burning Essences of Terror, a rare jewel, a skill charm or The Stone of Jordan",
+            "A new hireling, the Frost Grump, can be hired from Kashya during the event, and once hired he stays after it ends",
+            "Undo and Clean at Charsi's Forge now work right away, with no half-second wait after a temper or between their two clicks"
+          ],
+          "ja": [
+            "12月6日から1月1日まで、ローグの野営地にクリスマスがやって来ます。雪が降り、ウェイポイントの横にツリーが灯ります",
+            "イベント期間中、クランプスは各ランで一度襲ってくることがあり、倒すとローグたちから盗んだ12個の贈り物のうち1つを取り戻せます",
+            "12個の贈り物をすべて野営地のクリスマスツリーへ届けると、全スキル +3 のユニークのヘルム、クランプスの角がもらえます",
+            "1日1回クリスマスツリーをクリックすると無料の贈り物がもらえます。燃え盛る恐怖のエッセンス、レアの宝玉、スキルの護符、ヨルダンの石など",
+            "イベント期間中はカーシャから新しい傭兵「霜の偏屈者」を雇えます。一度雇えばイベント終了後も残ります",
+            "チャルシの炉の取り消しと初期化が、鍛錬の後や2回のクリックの間に半秒待たずにすぐ動作するようになりました"
+          ],
+          "de": [
+            "Vom 6. Dezember bis 1. Januar hält Weihnachten Einzug ins Lager der Jägerinnen, mit fallendem Schnee und einem erleuchteten Baum am Wegpunkt",
+            "Während des Events kann Krampus in jedem Durchgang einmal angreifen, und wer ihn tötet, holt eines der 12 Geschenke zurück, die er den Jägerinnen gestohlen hat",
+            "Bring alle 12 Geschenke zum Weihnachtsbaum im Lager und erhalte Krampus’ Hörner, einen einzigartigen Helm mit +3 auf alle Fertigkeiten",
+            "Klicke einmal am Tag auf den Weihnachtsbaum für ein kostenloses Geschenk, etwa Brennende Essenzen des Schreckens, ein seltenes Juwel, einen Fertigkeitszauber oder Der Stein von Jordan",
+            "Während des Events kann bei Kaschya ein neuer Söldner angeheuert werden, der Frostgrantler, und einmal angeheuert bleibt er auch nach dem Ende",
+            "Rückgängig und Reinigen in Charsis Schmiede wirken jetzt sofort, ohne halbe Sekunde Wartezeit nach dem Härten oder zwischen ihren zwei Klicks"
+          ],
+          "fr": [
+            "Noël arrive au Camp des Rogues du 6 décembre au 1er janvier, avec de la neige et un sapin illuminé près du relais",
+            "Pendant l’événement, Krampus peut attaquer une fois par partie, et le tuer permet de reprendre l’un des 12 cadeaux qu’il a volés aux Rogues",
+            "Apportez les 12 cadeaux au sapin de Noël du camp pour obtenir Cornes de Krampus, un heaume unique avec +3 à toutes les compétences",
+            "Cliquez une fois par jour sur le sapin de Noël pour un cadeau gratuit, comme des Essences brûlantes de terreur, un joyau rare, un charme de compétence ou La Pierre de Jordanie",
+            "Un nouveau mercenaire, le Grincheux du givre, peut être engagé auprès de Kashya pendant l’événement, et une fois engagé, il reste après la fin",
+            "Annuler et Nettoyer à la Forge de Charsi agissent désormais immédiatement, sans attente d’une demi-seconde après une trempe ou entre leurs deux clics"
+          ],
+          "ru": [
+            "С 6 декабря по 1 января в Лагерь разбойниц приходит Рождество: падает снег, а у Путевого камня горит елка",
+            "Во время события Крампус может напасть один раз за забег, а убийство возвращает один из 12 подарков, украденных у разбойниц",
+            "Отнесите все 12 подарков к рождественской елке в лагере и получите Рога Крампуса — уникальный шлем с +3 ко всем умениям",
+            "Раз в день щелкните по рождественской елке, чтобы получить бесплатный подарок: Обжигающие сущности Ужаса, редкий самоцвет, оберег умений или Иорданов камень",
+            "Во время события у Кашьи можно нанять нового наемника — Морозного ворчуна, и после найма он остается и после окончания события",
+            "Отменить и Очистить в Горне Чарси теперь срабатывают сразу, без ожидания в полсекунды после закалки или между двумя щелчками"
+          ],
+          "pl": [
+            "Od 6 grudnia do 1 stycznia do Obozowiska Łotrzyc przychodzą święta: pada śnieg, a przy punkcie nawigacyjnym świeci choinka",
+            "Podczas wydarzenia Krampus może zaatakować raz w każdym podejściu, a zabicie go odzyskuje jeden z 12 prezentów skradzionych Łotrzycom",
+            "Zanieś wszystkie 12 prezentów pod choinkę w obozie, aby zdobyć Rogi Krampusa, unikatowy hełm z +3 do wszystkich umiejętności",
+            "Raz dziennie kliknij choinkę, aby dostać darmowy prezent, np. Płonące Esencje Grozy, rzadki klejnot, talizman umiejętności lub Kamień Jordana",
+            "Podczas wydarzenia u Kashyi można wynająć nowego najemnika, Mroźnego Zrzędę, a raz wynajęty zostaje także po jego zakończeniu",
+            "Cofnij i Oczyść w Kuźni Charsi działają teraz od razu, bez czekania pół sekundy po hartowaniu ani między dwoma kliknięciami"
+          ]
+        }
+      }
+    },
+    {
       "version": "20261204-1117",
       "date": "2026-12-04",
       "kind": "game-fix",
@@ -8852,93 +9000,6 @@
           "entries": 13002,
           "added": 199,
           "changed": 458,
-          "removed": 0
-        }
-      ]
-    },
-    {
-      "version": "20261027-1539",
-      "date": "2026-10-27",
-      "kind": "translation",
-      "announce": false,
-      "summary": {
-        "zh-TW": "繁中、簡中：對照遊戲程式碼修正技能說明與名稱（犧牲類技能的生命門檻、聖光彈、霜灼／霜燃撞名等），補上屬性等級的標籤",
-        "zh-CN": "繁中、简中：对照游戏代码修正技能说明与名称（牺牲类技能的生命门槛、圣光弹、霜灼／霜燃撞名等），补上属性等级的标签",
-        "en": "Traditional and Simplified Chinese: skill descriptions and names checked against the game code (life threshold of Sacrifice-type skills, Holy Bolt, Frostburn/Frostfire clash) and stat level labels added",
-        "ja": "繁体字・簡体字中国語：ゲームのコードと照合してスキルの説明と名前を修正（献身などのライフ条件、聖なる一撃、名前の重複など）。能力値レベルの表示を追加",
-        "de": "Traditionelles und vereinfachtes Chinesisch: Fertigkeitsbeschreibungen und -namen mit dem Spielcode abgeglichen (Lebensschwelle opfernder Fertigkeiten, Heiliger Blitz, doppelte Namen) und Stufenanzeigen für Attribute ergänzt",
-        "fr": "Chinois traditionnel et simplifié : descriptions et noms de compétences vérifiés dans le code du jeu (seuil de vie des compétences de sacrifice, Trait sacré, noms en double) et libellés de niveau des attributs ajoutés",
-        "ru": "Традиционный и упрощенный китайский: описания и названия умений сверены с кодом игры (порог здоровья у умений с жертвой, Заряд Света, совпадающие названия), добавлены подписи уровней характеристик",
-        "pl": "Chiński tradycyjny i uproszczony: opisy i nazwy umiejętności sprawdzone z kodem gry (próg życia umiejętności z poświęceniem, Święty Pocisk, powtarzające się nazwy), dodano etykiety poziomów atrybutów"
-      },
-      "notes": {
-        "zh-TW": [
-          "繁中：待確認清單逐條對照遊戲程式碼，修正 13 條，例如血升、犧牲打擊「生命低於 40% 時不會發動」、霜灼（原本跟霜燃同名）、角色畫面的「屬性點數」、聖光彈兩枚以上時的「穿透」",
-          "簡中：修正 14 條，稱號改用 D2R 的屠魔者、勇士、守护者，修饰词女猎手、罗网"
-        ],
-        "en": [
-          "Traditional Chinese: 13 fixes from checking the open items against the game code (e.g. life threshold wording, Frostburn name clash, Stat Points label, Holy Bolt plural)",
-          "Simplified Chinese: 14 fixes, including the D2R titles Slayer/Champion/Guardian"
-        ]
-      },
-      "game": {
-        "desktop": "2026.1027.2"
-      },
-      "languages": [
-        {
-          "id": "zh-TW",
-          "status": "available",
-          "entries": 12853,
-          "added": 2,
-          "changed": 12,
-          "removed": 0
-        },
-        {
-          "id": "zh-CN",
-          "status": "beta",
-          "entries": 12852,
-          "added": 1,
-          "changed": 14,
-          "removed": 0
-        },
-        {
-          "id": "ja",
-          "status": "beta",
-          "entries": 12854,
-          "added": 1,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "de",
-          "status": "beta",
-          "entries": 12803,
-          "added": 1,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "fr",
-          "status": "beta",
-          "entries": 12803,
-          "added": 1,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ru",
-          "status": "beta",
-          "entries": 12803,
-          "added": 1,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "pl",
-          "status": "beta",
-          "entries": 12803,
-          "added": 1,
-          "changed": 0,
           "removed": 0
         }
       ]
