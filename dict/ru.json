@@ -15545,6 +15545,8 @@
  "Bring all 12 presents to the Christmas tree in camp to get Krampus's Horns, a unique helm with +3 to All Skills": "Отнесите все 12 подарков к рождественской елке в лагере и получите Рога Крампуса — уникальный шлем с +3 ко всем умениям",
  "Click the Christmas tree once a day for a free present, like Burning Essences of Terror, a rare jewel, a skill charm or The Stone of Jordan": "Раз в день щелкните по рождественской елке, чтобы получить бесплатный подарок: Обжигающие сущности Ужаса, редкий самоцвет, оберег умений или Иорданов камень",
  "A new hireling, the Frost Grump, can be hired from Kashya during the event, and once hired he stays after it ends": "Во время события у Кашьи можно нанять нового наемника — Морозного ворчуна, и после найма он остается и после окончания события",
+ "Crafted helms with All Skills made before the Christmas update no longer read \"Not legit\"": "Созданные до рождественского обновления шлемы со свойством \"Все умения\" больше не помечаются как \"Нечестно\"",
+ "Krampus's Horns now gives +4 to All Skills, and crafted helms keep up to +3": "Рога Крампуса теперь дают +4 ко всем умениям, а созданные шлемы сохраняют до +3",
  "Physical Damage": "Физический урон",
  "Fires # bolts of holy light that pierce #, for # damage (double to the undead).": "Выпускает снаряды священного света ({0}): они пронзают монстров (до {1}), урон: {2} (двойной против нежити).",
  "Evolves * into *:": "{0} – {1}:",
