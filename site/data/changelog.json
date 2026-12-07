@@ -2,6 +2,274 @@
   "schema": 1,
   "entries": [
     {
+      "version": "20261207-1116",
+      "date": "2026-12-07",
+      "kind": "game-fix",
+      "announce": true,
+      "summary": {
+        "zh-TW": "已支援桌面版遊戲 2026.1207.1",
+        "zh-CN": "已支持桌面版游戏 2026.1207.1",
+        "en": "Now supports desktop game 2026.1207.1",
+        "ja": "デスクトップ版ゲーム 2026.1207.1 に対応しました",
+        "de": "Unterstützt jetzt die Desktop-Version 2026.1207.1 des Spiels",
+        "fr": "Prend désormais en charge la version bureau 2026.1207.1 du jeu",
+        "ru": "Добавлена поддержка настольной версии игры 2026.1207.1",
+        "pl": "Obsługa wersji gry na komputer 2026.1207.1"
+      },
+      "game": {
+        "desktop": "2026.1207.1"
+      },
+      "launcher": "1.0.9",
+      "languages": [
+        {
+          "id": "zh-TW",
+          "status": "available",
+          "entries": 15389,
+          "added": 70,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "zh-CN",
+          "status": "available",
+          "entries": 15388,
+          "added": 70,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ja",
+          "status": "available",
+          "entries": 15394,
+          "added": 70,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "de",
+          "status": "available",
+          "entries": 15428,
+          "added": 70,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "fr",
+          "status": "available",
+          "entries": 15437,
+          "added": 70,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ru",
+          "status": "available",
+          "entries": 15476,
+          "added": 70,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "pl",
+          "status": "available",
+          "entries": 15466,
+          "added": 70,
+          "changed": 0,
+          "removed": 0
+        }
+      ],
+      "gameNotes": {
+        "version": "2026.1207.1",
+        "at": "2026-12-07T08:27:40.785Z",
+        "lines": {
+          "zh-TW": [
+            "坎卜斯之角現在改為附帶等級12神聖冰凍靈氣與暴風雪 +3，取代擊殺時施放暴風雪，已擁有的坎卜斯之角也適用",
+            "從坎卜斯那裡再把12份禮物帶到聖誕樹，就能獲得坎卜斯之面具，一頂附有擊中竊取生命與2個鑲孔的傭兵頭盔",
+            "獲得坎卜斯之面具後，再把12份禮物帶到聖誕樹，就能獲得坎卜斯之鞭，一把冰霜牢騷鬼專用、附帶等級12信念靈氣的連枷",
+            "獲得坎卜斯之鞭後，再把12份禮物帶到聖誕樹，就能獲得坎卜斯之皮，一件冰霜牢騷鬼專用、會施放降低抗性詛咒的盔甲",
+            "奪回全部48份禮物後，可以在聖誕樹寫一封信給迪亞布羅，並選擇你的禮物",
+            "野蠻人正當進行的線上工欲善其事，不再在接近結束時被中止而失去打造的物品",
+            "戰爭召喚施放戰鬥命令時，野蠻人自己的戰鬥指揮（連同戰爭旗幟與生命）現在會保持生效",
+            "線上模式中在恰西的熔爐淬鍊不再延遲、不再把一次淬鍊顯示兩次，伺服器重新傳送存檔時也不再失去「復原」",
+            "在很深的恐懼階，大數字也會正確顯示，例如每秒傷害顯示為 4.16T 而非 4164931m，並使用電腦的小數點與千分位符號",
+            "在恰西的熔爐中，底材會疊加數值的符文之語屬性行（例如聖騎士盾牌上鳳凰的傷害強化）現在會亮起並顯示淬鍊次數",
+            "粉碎打擊的滑鼠提示與維基現在會說明，超過恐懼第266階後階數越深，扣除的生命越少；實際效果一直都是如此",
+            "施法速度的滑鼠提示不再告訴武器流派超過上限的速度沒有效果，因為武器技能有自己的上限",
+            "伺服器遺失自己的某個請求時，你的英雄不再卡住好幾個小時、無法淬鍊或開始一局",
+            "聖騎士的祝福之鎚、聖光彈與天堂之拳現在會像施法者的法術一樣，隨物品的魔法技能傷害與閃電技能傷害 +% 成長",
+            "魔法使的冰寒專精與閃電專精現在會像附魔對火焰技能一樣，倍增你的冰寒與閃電技能",
+            "與《暗黑破壞神 II》相同，物品每為魔法使的連鎖閃電提升5級，就會多跳一次",
+            "與《暗黑破壞神 II》相同，傭兵裝備上的降低抗性現在會詛咒他擊中的怪物周圍的所有怪物",
+            "打造物品的準確率與傷害強化屬性行會顯示傷害數值，而不只是「最大傷害強化」",
+            "物品欄已滿時，打造物品的訊息會說明它被放到哪個儲物箱分頁",
+            "聖騎士的專注現在會像魔法使的專精一樣倍增你的鎚子與天堂之拳，每等級再提高8%",
+            "英雄在恐懼階已開啟時賣出的喬丹之石會被消耗，恰西的「買回」頁面不再出現它"
+          ],
+          "zh-CN": [
+            "坎卜斯之角现在改为附带等级12神圣之冰光环与暴风雪 +3，取代击杀时施放暴风雪，已拥有的坎卜斯之角也适用",
+            "从坎卜斯那里再把12份礼物带到圣诞树，就能获得坎卜斯之面具，一顶附有击中时偷取生命与2个镶孔的佣兵头盔",
+            "获得坎卜斯之面具后，再把12份礼物带到圣诞树，就能获得坎卜斯之鞭，一把冰霜牢骚鬼专用、附带等级12定罪光环的连枷",
+            "获得坎卜斯之鞭后，再把12份礼物带到圣诞树，就能获得坎卜斯之皮，一件冰霜牢骚鬼专用、会施放降低抗性诅咒的盔甲",
+            "夺回全部48份礼物后，可以在圣诞树写一封信给迪亚波罗，并选择你的礼物",
+            "野蛮人正当进行的在线交易的工具，不再在接近结束时被中止而失去打造的物品",
+            "战争召唤施放战斗号令时，野蛮人自己的战斗指挥（连同战争旗帜与生命）现在会保持生效",
+            "在线模式下在恰西的熔炉淬火不再延迟、不再把一次淬火显示两次，服务器重新发送存档时也不再丢失“撤销”",
+            "在很深的恐惧阶，大数字也会正确显示，例如每秒伤害显示为 4.16T 而非 4164931m，并使用电脑的小数点与千位分隔符",
+            "在恰西的熔炉中，底材会叠加数值的符文之语属性行（例如圣骑士盾牌上凤凰的强化伤害）现在会亮起并显示淬火次数",
+            "粉碎打击的提示框与维基现在会说明，超过恐惧第266阶后阶数越深，扣除的生命越少；实际效果一直都是如此",
+            "更快速施法的提示框不再告诉武器流派超过上限的速度没有效果，因为武器技能有自己的上限",
+            "服务器丢失自己的某个请求时，你的英雄不再卡住好几个小时、无法淬火或开始一局",
+            "圣骑士的祝福之锤、圣光弹与天堂之拳现在会像施法者的法术一样，随物品的魔法技能伤害与闪电技能伤害 +% 成长",
+            "巫师的冰系精通与雷系精通现在会像附魔火焰对火焰技能一样，倍增你的冰霜与闪电技能",
+            "与《暗黑破坏神 II》相同，物品每为巫师的连锁闪电提升5级，就会多跳一次",
+            "与《暗黑破坏神 II》相同，佣兵装备上的降低抗性现在会诅咒他击中的怪物周围的所有怪物",
+            "打造物品的命中值与强化伤害属性行会显示伤害数值，而不只是“强化最大伤害”",
+            "物品栏已满时，打造物品的消息会说明它被放到哪个储藏箱分页",
+            "圣骑士的专注现在会像巫师的精通一样倍增你的锤子与天堂之拳，每等级再提高8%",
+            "英雄在恐惧阶已开启时卖出的乔丹之石会被消耗，恰西的“买回”页面不再出现它"
+          ],
+          "en": [
+            "Krampus's Horns now has a level 12 Holy Freeze aura and +3 to Blizzard instead of Blizzard on kill, the Horns you already have too",
+            "Bring 12 more presents from Krampus to the Christmas tree for Krampus's Mask, a helm for your mercenary with life steal and two sockets",
+            "After the Mask, bring 12 more presents to the Christmas tree for Krampus's Lash, a Frost Grump flail with a level 12 Conviction aura",
+            "After the Lash, bring 12 more presents to the Christmas tree for Krampus's Hide, a Frost Grump armor that curses with Lower Resist",
+            "Write one letter to Diablo at the Christmas tree once all 48 presents are back, and choose your gift",
+            "A Barbarian's honest online Tools of the Trade run is no longer stopped near its end, losing its crafted item",
+            "A Barbarian's own Battle Command, with its War Banner and its life, now stays up when Call to Arms casts its Battle Orders",
+            "Tempering at Charsi's Forge online no longer lags, shows a temper twice or loses an Undo when the server sends your save again",
+            "Big numbers read right at deep Terror tiers, as 4.16T damage a second rather than 4164931m, with your computer's decimal and thousands marks",
+            "At Charsi's Forge, a runeword's line its base adds to, like Phoenix's Enhanced Damage on a Paladin shield, now lights and shows its tempers",
+            "Crushing Blow's hover and the wiki now say it takes less past Terror tier 266, the deeper the tier, as it always has there",
+            "The Faster Cast Rate hover no longer tells a weapon build that its speed past the cap does nothing, as weapon skills have their own cap",
+            "Your hero no longer stays stuck for hours, unable to temper or start a run, when the server loses one of its own calls",
+            "Your Paladin's Blessed Hammer, Holy Bolt and Fist of the Heavens grow with items' +% Magic and Lightning Skill Damage, as casters' spells do",
+            "Your Sorceress's Cold Mastery and Lightning Mastery multiply your cold and lightning skills, as Enchant does your fire",
+            "Your Sorceress's Chain Lightning jumps once more for every 5 levels items add to it, as Diablo II's does",
+            "Lower Resist from a mercenary's gear now curses every monster near the one he hits, as in Diablo II",
+            "A crafted item's Attack Rating and Enhanced Damage line shows its damage number, not just \"Enhanced Maximum Damage\"",
+            "When your inventory is full, the message for your crafted item says which stash tab it went to",
+            "Your Paladin's Concentration multiplies your hammers and Fist of the Heavens, 8% more a level, as the Sorceress's masteries do",
+            "A Stone of Jordan your hero sells with the Terror tiers open is spent, and Charsi's Buy Back page no longer offers it"
+          ],
+          "ja": [
+            "クランプスの角が、キル時のブリザードの代わりにレベル12の聖なる冷気のオーラとブリザード +3 を持つようになりました。すでに持っている角にも適用されます",
+            "クランプスからさらに12個の贈り物を取り戻してクリスマスツリーへ届けると、ライフ吸収とソケット2つが付いた傭兵用のヘルム、クランプスの仮面がもらえます",
+            "クランプスの仮面の後、さらに12個の贈り物をクリスマスツリーへ届けると、レベル12の信念のオーラが付いた霜の偏屈者用のフレイル、クランプスの鞭がもらえます",
+            "クランプスの鞭の後、さらに12個の贈り物をクリスマスツリーへ届けると、耐性低下の呪いをかける霜の偏屈者用の鎧、クランプスの皮がもらえます",
+            "48個の贈り物をすべて取り戻すと、クリスマスツリーでディアブロに手紙を1通書いて、贈り物を選べます",
+            "バーバリアンが正当にプレイしたオンラインの「商売道具」のランが、終盤で止められて製作したアイテムを失うことがなくなりました",
+            "召集が鼓舞を発動しても、バーバリアン自身の戦闘指揮が軍旗とライフごと維持されるようになりました",
+            "オンラインでのチャルシの炉の鍛錬が、遅延したり、1回の鍛錬を2回表示したり、サーバーがセーブデータを再送したときに「取り消し」を失ったりしなくなりました",
+            "深い恐怖の段階でも大きな数値が正しく表示されるようになりました。毎秒ダメージは 4164931m ではなく 4.16T のように、パソコンの小数点と桁区切りで表示されます",
+            "チャルシの炉で、ベースアイテムが値を加えるルーンワードの行（パラディンの盾に入れた不死鳥のダメージを強化など）が点灯し、鍛錬回数が表示されるようになりました",
+            "クラッシング・ブローのツールチップと Wiki に、恐怖 第266段階を超えると段階が深いほど削る量が少なくなることが表示されるようになりました（実際の効果は以前から同じです）",
+            "スキル発動速度のツールチップが、武器ビルドに上限を超えた速度は無効だと表示しなくなりました。武器スキルには独自の上限があります",
+            "サーバーが自身の処理を1つ失っても、英雄が何時間も止まって鍛錬やランの開始ができなくなることはなくなりました",
+            "パラディンの祝福の鎚、聖なる一撃、天界の拳が、術者の呪文と同じくアイテムの魔法スキルダメージと電撃スキルダメージ +% で強くなるようになりました",
+            "ソーサレスのコールドマスターとライトニングマスターが、ファイアエンチャントが火炎スキルにするのと同じく、冷気と電撃のスキルを乗算で強化するようになりました",
+            "『ディアブロ II』と同じく、ソーサレスのチェインライトニングがアイテムで5レベル上がるごとに1回多く跳ねるようになりました",
+            "『ディアブロ II』と同じく、傭兵の装備の耐性低下が、傭兵が攻撃したモンスターの周りにいるすべてのモンスターに呪いをかけるようになりました",
+            "製作したアイテムの命中率とダメージ強化の行に、「最大ダメージ強化」だけでなくダメージの数値が表示されるようになりました",
+            "所持品がいっぱいのとき、製作したアイテムのメッセージに保管箱のどのタブに入ったかが表示されるようになりました",
+            "パラディンの精神統一が、ソーサレスのマスターと同じく鎚と天界の拳を乗算で強化するようになりました。レベルごとに8%上昇します",
+            "恐怖の段階が開いている状態で英雄が売ったヨルダンの石は消費され、チャルシの「買い戻し」ページに出なくなりました"
+          ],
+          "de": [
+            "Krampus’ Hörner haben jetzt eine Heiliger-Frost-Aura der Stufe 12 und +3 auf Blizzard statt Blizzard beim Töten, auch bereits vorhandene Hörner",
+            "Bring 12 weitere Geschenke von Krampus zum Weihnachtsbaum und erhalte Krampus’ Maske, einen Helm für deinen Söldner mit abgesaugtem Leben und zwei Sockeln",
+            "Bring nach der Maske 12 weitere Geschenke zum Weihnachtsbaum und erhalte Krampus’ Peitsche, einen Flegel für den Frostgrantler mit einer Verurteilung-Aura der Stufe 12",
+            "Bring nach der Peitsche 12 weitere Geschenke zum Weihnachtsbaum und erhalte Krampus’ Fell, eine Rüstung für den Frostgrantler, die mit Widerstandsschwund verflucht",
+            "Sind alle 48 Geschenke zurück, schreibe am Weihnachtsbaum einen Brief an Diablo und wähle dein Geschenk",
+            "Ein ehrlicher Online-Durchgang von \"Das richtige Werkzeug\" eines Barbaren wird nicht mehr kurz vor dem Ende abgebrochen, wodurch sein gefertigter Gegenstand verloren ging",
+            "Der eigene Kampfaufruf eines Barbaren bleibt jetzt samt Kriegsbanner und Leben bestehen, wenn Ruf zu den Waffen seine Kampfbefehle wirkt",
+            "Das Härten in Charsis Schmiede hängt online nicht mehr, zeigt eine Härtung nicht mehr doppelt und verliert kein Rückgängig mehr, wenn der Server deinen Spielstand erneut sendet",
+            "Große Zahlen sind auf tiefen Schreckensstufen richtig lesbar, etwa 4,16T Schaden pro Sekunde statt 4164931m, mit den Dezimal- und Tausendertrennzeichen deines Computers",
+            "In Charsis Schmiede leuchtet eine Runenwort-Zeile, zu der die Basis beiträgt, etwa Erhöhter Schaden von Phönix auf einem Paladinschild, jetzt auf und zeigt ihre Härtungen",
+            "Der Tooltip von Vernichtender Schlag und das Wiki sagen jetzt, dass er ab Schrecken Stufe 266 weniger abzieht, je tiefer die Stufe, wie er es dort schon immer getan hat",
+            "Der Tooltip der Zauberrate sagt einem Waffen-Build nicht mehr, dass Tempo über der Obergrenze nichts bringt, denn Waffenfertigkeiten haben ihre eigene Obergrenze",
+            "Dein Held hängt nicht mehr stundenlang fest, ohne härten oder einen Durchgang starten zu können, wenn der Server einen seiner eigenen Aufrufe verliert",
+            "Gesegneter Hammer, Heiliger Blitz und Himmelsfaust deines Paladins wachsen jetzt wie die Zauber von Zauberwirkern mit +% Magie- und Blitzfertigkeitsschaden von Gegenständen",
+            "Kältebeherrschung und Blitzbeherrschung deiner Zauberin multiplizieren jetzt deine Kälte- und Blitzfertigkeiten, wie Verzaubern dein Feuer",
+            "Der Kettenblitz deiner Zauberin springt wie in Diablo II je 5 Stufen durch Gegenstände einmal mehr",
+            "Widerstandsschwund aus der Ausrüstung eines Söldners verflucht jetzt wie in Diablo II jedes Monster in der Nähe des getroffenen",
+            "Die Zeile Angriffswert und Erhöhter Schaden eines gefertigten Gegenstands zeigt ihren Schadenswert, nicht nur \"Verbesserter max. Schaden\"",
+            "Ist dein Inventar voll, sagt die Meldung zu deinem gefertigten Gegenstand, in welchen Schatz-Reiter er gewandert ist",
+            "Die Konzentration deines Paladins multipliziert jetzt deine Hämmer und Himmelsfaust, 8% mehr pro Stufe, wie die Beherrschungen der Zauberin",
+            "Ein Stein von Jordan, den dein Held bei offenen Schreckensstufen verkauft, ist verbraucht, und Charsis Zurückkaufen-Seite bietet ihn nicht mehr an"
+          ],
+          "fr": [
+            "Cornes de Krampus a désormais une aura Immobilisation sacrée de niveau 12 et +3 à Blizzard au lieu de Blizzard en tuant, y compris les Cornes que vous possédez déjà",
+            "Apportez 12 cadeaux de plus repris à Krampus au sapin de Noël pour obtenir Masque de Krampus, un heaume pour votre mercenaire avec vol de vie et deux châsses",
+            "Après le Masque, apportez 12 cadeaux de plus au sapin de Noël pour obtenir Fouet de Krampus, un fléau pour le Grincheux du givre avec une aura Conviction de niveau 12",
+            "Après le Fouet, apportez 12 cadeaux de plus au sapin de Noël pour obtenir Peau de Krampus, une armure pour le Grincheux du givre qui maudit avec Résistance moindre",
+            "Une fois les 48 cadeaux repris, écrivez une lettre à Diablo au sapin de Noël et choisissez votre cadeau",
+            "Une partie honnête en ligne d’Outils du métier avec un Barbare n’est plus interrompue près de la fin, ce qui faisait perdre l’objet fabriqué",
+            "La Commande de bataille propre à un Barbare, avec sa Bannière de guerre et sa vie, reste désormais active quand Cri de ralliement lance ses Ordres de combat",
+            "Tremper à la Forge de Charsi en ligne ne rame plus, n’affiche plus une trempe deux fois et ne perd plus un Annuler quand le serveur renvoie votre sauvegarde",
+            "Les grands nombres s’affichent correctement aux paliers de Terreur profonds, comme 4,16T de dégâts par seconde au lieu de 4164931m, avec les séparateurs décimaux et de milliers de votre ordinateur",
+            "À la Forge de Charsi, une ligne de mot runique à laquelle sa base s’ajoute, comme les Dégâts supplémentaires de Phénix sur un bouclier de Paladin, s’allume désormais et affiche ses trempes",
+            "L’infobulle de Coup écrasant et le wiki indiquent désormais qu’il retire moins au-delà de Terreur, palier 266, d’autant moins que le palier est profond, comme cela a toujours été le cas",
+            "L’infobulle de Vit. des sorts ne dit plus à un build d’arme que sa vitesse au-delà du plafond ne sert à rien, car les compétences d’arme ont leur propre plafond",
+            "Votre héros ne reste plus bloqué pendant des heures, incapable de tremper ou de lancer une partie, quand le serveur perd l’un de ses propres appels",
+            "Marteau béni, Trait sacré et Poing des Cieux de votre Paladin progressent désormais avec les +% de dégâts des compétences de Magie et de Foudre des objets, comme les sorts des lanceurs de sorts",
+            "Maîtrise du Froid et Maîtrise de la Foudre de votre Sorcière multiplient désormais vos compétences de froid et de foudre, comme Enchanter le fait pour le feu",
+            "Chaîne d’éclairs de votre Sorcière rebondit une fois de plus tous les 5 niveaux que lui ajoutent les objets, comme dans Diablo II",
+            "Résistance moindre venant de l’équipement d’un mercenaire maudit désormais tous les monstres proches de celui qu’il frappe, comme dans Diablo II",
+            "La ligne Score d’attaque et Dégâts supplémentaires d’un objet fabriqué affiche sa valeur de dégâts, pas seulement \"Dégâts max. améliorés\"",
+            "Quand votre inventaire est plein, le message de votre objet fabriqué indique dans quel onglet de la réserve il est allé",
+            "Concentration de votre Paladin multiplie désormais vos marteaux et Poing des Cieux, 8% de plus par niveau, comme les maîtrises de la Sorcière",
+            "Une Pierre de Jordanie vendue par votre héros alors que les paliers de Terreur sont ouverts est consommée, et la page Racheter de Charsi ne la propose plus"
+          ],
+          "ru": [
+            "Рога Крампуса теперь дают ауру \"Священный холод\" 12-го уровня и +3 к \"Снежной буре\" вместо \"Снежной бури\" при убийстве, в том числе уже полученные Рога",
+            "Отнесите еще 12 подарков от Крампуса к рождественской елке и получите Маску Крампуса — шлем для наемника с похищением здоровья и двумя гнездами",
+            "После Маски отнесите еще 12 подарков к рождественской елке и получите Плеть Крампуса — цеп для Морозного ворчуна с аурой \"Осуждение\" 12-го уровня",
+            "После Плети отнесите еще 12 подарков к рождественской елке и получите Шкуру Крампуса — доспех для Морозного ворчуна, накладывающий проклятие \"Снижение сопротивления\"",
+            "Когда все 48 подарков возвращены, напишите у рождественской елки одно письмо Диабло и выберите свой подарок",
+            "Честный онлайн-забег варвара в \"Инструментах мастера\" больше не прерывается под конец с потерей созданного предмета",
+            "Собственный \"Боевой призыв\" варвара вместе с \"Боевым знаменем\" и здоровьем теперь сохраняется, когда \"Призыв к оружию\" применяет \"Боевые приказы\"",
+            "Закалка в Горне Чарси в онлайн-игре больше не тормозит, не показывает закалку дважды и не теряет \"Отменить\", когда сервер повторно присылает сохранение",
+            "Большие числа на глубоких ступенях Ужаса отображаются правильно, например 4,16T урона в секунду вместо 4164931m, с разделителями дробной части и тысяч вашего компьютера",
+            "В Горне Чарси строка рунного слова, к которой добавляет основа, например \"Повышенный урон\" Феникса на щите паладина, теперь подсвечивается и показывает закалки",
+            "Подсказка \"Сокрушительного удара\" и вики теперь сообщают, что после Ужаса, ступень 266 он отнимает меньше, чем глубже ступень, — так было всегда",
+            "Подсказка скорости умений больше не говорит билду с оружием, что скорость сверх предела ничего не дает: у умений с оружием свой предел",
+            "Ваш герой больше не застревает на несколько часов без возможности закалки или начала забега, когда сервер теряет один из своих вызовов",
+            "\"Освященный молот\", \"Заряд Света\" и \"Длань небес\" паладина теперь растут от +% к урону от умений магии и молнии с предметов, как заклинания заклинателей",
+            "\"Мастер льда\" и \"Мастер молнии\" волшебницы теперь умножают ваши умения льда и молнии, как \"Чары\" — огненные",
+            "\"Цепная молния\" волшебницы перескакивает еще раз за каждые 5 уровней, добавленных предметами, как в Diablo II",
+            "\"Снижение сопротивления\" со снаряжения наемника теперь проклинает всех монстров рядом с тем, кого он бьет, как в Diablo II",
+            "Строка рейтинга атаки и повышенного урона на созданном предмете показывает значение урона, а не только \"Повышенный максимальный урон\"",
+            "Если инвентарь полон, сообщение о созданном предмете указывает, на какую вкладку тайника он попал",
+            "\"Сосредоточенность\" паладина теперь умножает ваши молоты и \"Длань небес\", на 8% больше за уровень, как мастерства волшебницы",
+            "Иорданов камень, проданный героем при открытых ступенях Ужаса, расходуется, и на странице выкупа у Чарси его больше нет"
+          ],
+          "pl": [
+            "Rogi Krampusa mają teraz aurę Święty Chłód na poziomie 12 i +3 do Zamieci zamiast Zamieci przy zabiciu, także Rogi, które już masz",
+            "Zanieś 12 kolejnych prezentów od Krampusa pod choinkę, aby zdobyć Maskę Krampusa, hełm dla najemnika z kradzieżą zdrowia i dwoma gniazdami",
+            "Po Masce zanieś 12 kolejnych prezentów pod choinkę, aby zdobyć Bicz Krampusa, korbacz dla Mroźnego Zrzędy z aurą Przekonanie na poziomie 12",
+            "Po Biczu zanieś 12 kolejnych prezentów pod choinkę, aby zdobyć Skórę Krampusa, zbroję dla Mroźnego Zrzędy, która rzuca klątwę Zmniejszenie Odporności",
+            "Gdy wszystkie 48 prezentów wróci, napisz pod choinką jeden list do Diablo i wybierz swój prezent",
+            "Uczciwe podejście online Barbarzyńcy w Narzędziach pracy nie jest już przerywane pod koniec, przez co przepadał wytworzony przedmiot",
+            "Własne Dowodzenie Barbarzyńcy wraz z Sztandarem Wojennym i zdrowiem utrzymuje się teraz, gdy Wezwanie do Broni rzuca Rozkazy",
+            "Hartowanie w Kuźni Charsi w grze online już się nie zacina, nie pokazuje hartowania dwa razy i nie traci Cofnij, gdy serwer ponownie wysyła zapis",
+            "Duże liczby na głębokich stopniach Grozy wyświetlają się poprawnie, np. 4,16T obrażeń na sekundę zamiast 4164931m, z separatorami dziesiętnymi i tysięcy twojego komputera",
+            "W Kuźni Charsi wiersz słowa runicznego, do którego dodaje baza, np. Zwiększone obrażenia Feniksa na tarczy Paladyna, teraz się podświetla i pokazuje hartowania",
+            "Podpowiedź Pchnięcia i wiki mówią teraz, że po stopniu 266 Grozy zabiera ono mniej, im głębszy stopień, jak zawsze tam było",
+            "Podpowiedź szybkości rzucania czarów nie mówi już buildowi z bronią, że szybkość ponad limit nic nie daje, bo umiejętności broni mają własny limit",
+            "Twój bohater nie utyka już na wiele godzin bez możliwości hartowania lub rozpoczęcia podejścia, gdy serwer zgubi jedno ze swoich wywołań",
+            "Błogosławiony Młot, Święty Pocisk i Pięść Niebios twojego Paladyna rosną teraz z +% do obrażeń od umiejętności magii i błyskawic z przedmiotów, jak czary rzucających zaklęcia",
+            "Mistrzostwo we Władaniu Zimnem i Mistrzostwo we Władaniu Błyskawicami twojej Czarodziejki mnożą teraz umiejętności zimna i błyskawic, tak jak Zaklinanie ognia",
+            "Seryjne Błyskawice twojej Czarodziejki przeskakują o raz więcej co 5 poziomów dodanych przez przedmioty, jak w Diablo II",
+            "Zmniejszenie Odporności z wyposażenia najemnika przeklina teraz każdego potwora w pobliżu trafionego, jak w Diablo II",
+            "Wiersz skuteczności ataku i zwiększonych obrażeń wytworzonego przedmiotu pokazuje wartość obrażeń, a nie tylko \"Zwiększone maksymalne obrażenia\"",
+            "Gdy ekwipunek jest pełny, komunikat o wytworzonym przedmiocie mówi, do której zakładki skrytki trafił",
+            "Koncentracja twojego Paladyna mnoży teraz młoty i Pięść Niebios, o 8% więcej na poziom, jak mistrzostwa Czarodziejki",
+            "Kamień Jordana sprzedany przez bohatera przy otwartych stopniach Grozy zostaje zużyty, a strona Odkup u Charsi już go nie oferuje"
+          ]
+        }
+      }
+    },
+    {
       "version": "20261205-1914",
       "date": "2026-12-05",
       "kind": "game-fix",
@@ -9033,83 +9301,6 @@
           "entries": 13063,
           "added": 0,
           "changed": 0,
-          "removed": 0
-        }
-      ]
-    },
-    {
-      "version": "20261027-2243",
-      "date": "2026-10-27",
-      "kind": "language",
-      "announce": false,
-      "summary": {
-        "zh-TW": "七種語言全部升為正式版：繁中、簡中、日、德、法、俄、波蘭文都通過第二輪審稿、遊戲內漏翻檢查與桌面版／網頁版截圖檢查；死亡畫面的物理傷害、各語言的截圖修正一併更新",
-        "zh-CN": "七种语言全部升为正式版：繁中、简中、日、德、法、俄、波兰文都通过第二轮审校、游戏内漏翻检查与桌面版／网页版截图检查；死亡画面的物理伤害、各语言的截图修正一并更新",
-        "en": "All seven languages are now final: Traditional and Simplified Chinese, Japanese, German, French, Russian and Polish passed a second review, an in-game check for untranslated text and desktop/web screenshot checks; also fixes the death screen's physical damage and each language's screenshot findings",
-        "ja": "7言語すべてが正式版になりました。繁体字・簡体字中国語、日本語、ドイツ語、フランス語、ロシア語、ポーランド語が、2回目のレビュー、ゲーム内の未翻訳チェック、デスクトップ版・ブラウザー版のスクリーンショット確認を通過。死亡画面の物理ダメージと各言語のスクリーンショット確認による修正も反映",
-        "de": "Alle sieben Sprachen sind jetzt final: traditionelles und vereinfachtes Chinesisch, Japanisch, Deutsch, Französisch, Russisch und Polnisch haben eine zweite Durchsicht, eine Prüfung auf unübersetzte Texte im Spiel und Screenshot-Prüfungen für Desktop und Browser bestanden; dazu der physische Schaden im Todesbildschirm und die Korrekturen aus den Screenshots",
-        "fr": "Les sept langues passent en version finale : le chinois traditionnel et simplifié, le japonais, l'allemand, le français, le russe et le polonais ont passé une deuxième relecture, une vérification des textes non traduits en jeu et une vérification des captures sur ordinateur et navigateur ; avec les dégâts physiques de l'écran de mort et les corrections issues des captures",
-        "ru": "Все семь языков теперь в финальной версии: традиционный и упрощенный китайский, японский, немецкий, французский, русский и польский прошли вторую вычитку, проверку непереведенного текста в игре и проверку скриншотов на компьютере и в браузере; также исправлен физический урон на экране смерти и учтены замечания по скриншотам",
-        "pl": "Wszystkie siedem języków jest teraz w wersji ostatecznej: chiński tradycyjny i uproszczony, japoński, niemiecki, francuski, rosyjski i polski przeszły drugą korektę, sprawdzenie nieprzetłumaczonych tekstów w grze i sprawdzenie zrzutów ekranu na komputerze i w przeglądarce; poprawiono też obrażenia fizyczne na ekranie śmierci i uwagi ze zrzutów ekranu"
-      },
-      "game": {
-        "desktop": "2026.1027.2"
-      },
-      "languages": [
-        {
-          "id": "zh-TW",
-          "status": "available",
-          "entries": 12984,
-          "added": 9,
-          "changed": 14,
-          "removed": 0
-        },
-        {
-          "id": "zh-CN",
-          "status": "available",
-          "entries": 12983,
-          "added": 1,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ja",
-          "status": "available",
-          "entries": 12989,
-          "added": 4,
-          "changed": 27,
-          "removed": 0
-        },
-        {
-          "id": "de",
-          "status": "available",
-          "entries": 13023,
-          "added": 2,
-          "changed": 24,
-          "removed": 0
-        },
-        {
-          "id": "fr",
-          "status": "available",
-          "entries": 13032,
-          "added": 3,
-          "changed": 22,
-          "removed": 0
-        },
-        {
-          "id": "ru",
-          "status": "available",
-          "entries": 13073,
-          "added": 22,
-          "changed": 46,
-          "removed": 0
-        },
-        {
-          "id": "pl",
-          "status": "available",
-          "entries": 13063,
-          "added": 61,
-          "changed": 46,
           "removed": 0
         }
       ]
