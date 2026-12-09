@@ -2,6 +2,266 @@
   "schema": 1,
   "entries": [
     {
+      "version": "20261209-1015",
+      "date": "2026-12-09",
+      "kind": "game-fix",
+      "announce": true,
+      "summary": {
+        "zh-TW": "已支援桌面版遊戲 2026.1209.1",
+        "zh-CN": "已支持桌面版游戏 2026.1209.1",
+        "en": "Now supports desktop game 2026.1209.1",
+        "ja": "デスクトップ版ゲーム 2026.1209.1 に対応しました",
+        "de": "Unterstützt jetzt die Desktop-Version 2026.1209.1 des Spiels",
+        "fr": "Prend désormais en charge la version bureau 2026.1209.1 du jeu",
+        "ru": "Добавлена поддержка настольной версии игры 2026.1209.1",
+        "pl": "Obsługa wersji gry na komputer 2026.1209.1"
+      },
+      "game": {
+        "desktop": "2026.1209.1"
+      },
+      "launcher": "1.0.9",
+      "languages": [
+        {
+          "id": "zh-TW",
+          "status": "available",
+          "entries": 15414,
+          "added": 25,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "zh-CN",
+          "status": "available",
+          "entries": 15413,
+          "added": 25,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ja",
+          "status": "available",
+          "entries": 15419,
+          "added": 25,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "de",
+          "status": "available",
+          "entries": 15453,
+          "added": 25,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "fr",
+          "status": "available",
+          "entries": 15462,
+          "added": 25,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ru",
+          "status": "available",
+          "entries": 15501,
+          "added": 25,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "pl",
+          "status": "available",
+          "entries": 15491,
+          "added": 25,
+          "changed": 0,
+          "removed": 0
+        }
+      ],
+      "gameNotes": {
+        "version": "2026.1209.1",
+        "at": "2026-12-09T07:45:16.763Z",
+        "lines": {
+          "zh-TW": [
+            "「自動換武器」（在「遊戲設定」中預設關閉）會讓英雄切換到武器組 II，施放該組裝備提供的持續技能，例如戰鬥命令與魔像",
+            "你的冰霜牢騷鬼可以在左手再拿一把單手斧、釘鎚或短棒，並以兩把武器輪流攻擊",
+            "在桌面版的選單中，「字型」可以載入你自己的字型檔，遊戲文字會改用該字型顯示（選擇D2的字型即可還原）",
+            "淬鍊已加倍的物品，在「清除」後重新淬鍊至上限，就能再次使用地獄熔爐",
+            "淬鍊加倍後已經「清除」過的物品，也能再次使用地獄熔爐",
+            "地獄熔爐失敗後，物品不再以紅字顯示「地獄熔爐失敗」，因為達到上限時可以再試一次",
+            "在Windows上，桌面版不再於擷取遊戲檔案的最後階段停住，最後一個步驟中途中斷時也不會遺失遊戲檔案",
+            "一局結束時，點擊傳送門的下半部現在會開啟傳送門，以前會點到傳送門下方的物品",
+            "一局結束時連續點擊傳送門兩次，英雄不再走過傳送門而沒有進入",
+            "線上專家級英雄死亡時，現在都會在營地的墓地留下墳墓；以前從未抵達恐懼階的英雄不會留下墳墓",
+            "英雄在線上模式中快速完成並帶回大量金幣的一局（例如野蠻人的）不再遭到拒絕",
+            "法力球現在會像生命球一樣縮寫大數字，例如顯示 20.36k 而非 20359",
+            "恰西的熔爐中，鐵砧上方的訊息不再遮住你的精華數量",
+            "傭兵面板與物品欄中的戒指和護身符不再偏離欄位中央",
+            "以你自己的字型，或缺少D2字型時代替使用的字型顯示文字時，字母上方不再出現多餘的記號",
+            "死靈法師的骨牆與降低抗性現在會像骷髏專精對召喚物一樣，倍增你的骨系與毒素法術，每等級再提高20%",
+            "通關的恐懼階會依傳送平台提供的每個選項各開啟一道標有章節名稱的紅色傳送門，因此第四章與第五章也能經由傳送門前往",
+            "本職業尚未學習的技能透過「+N 技能」取得時，現在會和《暗黑破壞神 II》一樣，以你已學習的點數計算傷害協同加成",
+            "圍城中，施法速度恩賜卡片的百分比不再顯示一長串小數",
+            "在較舊的Mac上，桌面版現在會使用顯示卡，遊戲不再卡頓，英雄的顏色也不再發白"
+          ],
+          "zh-CN": [
+            "“自动切换武器”（在“游戏设定”中默认关闭）会让英雄切换到武器组 II，施放该组装备提供的持续技能，例如战斗号令与傀儡",
+            "你的冰霜牢骚鬼可以在左手再拿一把单手斧、钉锤或木棒，并用两把武器轮流攻击",
+            "在桌面版的菜单中，“字体”可以加载你自己的字体文件，游戏文字会改用该字体显示（选择 D2 的字体即可还原）",
+            "淬火已翻倍的物品，在“清除”后重新淬火至上限，就能再次使用地狱熔炉",
+            "淬火翻倍后已经“清除”过的物品，也能再次使用地狱熔炉",
+            "地狱熔炉失败后，物品不再以红字显示“地狱熔炉失败”，因为达到上限时可以再试一次",
+            "在 Windows 上，桌面版不再在提取游戏文件的最后阶段卡住，最后一个步骤中途中断时也不会丢失游戏文件",
+            "一局结束时，点击传送门的下半部现在会开启传送门，以前会点到传送门下方的物品",
+            "一局结束时连续点击传送门两次，英雄不再走过传送门而没有进入",
+            "在线专家模式英雄死亡时，现在都会在营地的墓地留下坟墓；以前从未到达恐惧阶的英雄不会留下坟墓",
+            "英雄在在线模式中快速完成并带回大量金币的一局（例如野蛮人的）不再被拒绝",
+            "法力球现在会像生命球一样缩写大数字，例如显示 20.36k 而非 20359",
+            "恰西的熔炉中，铁砧上方的信息不再遮住你的精华数量",
+            "佣兵面板与物品栏中的戒指和护符不再偏离栏位中央",
+            "以你自己的字体，或缺少 D2 字体时代替使用的字体显示文字时，字母上方不再出现多余的记号",
+            "死灵法师的骨墙与降低抗性现在会像骷髅精通对召唤物一样，倍增你的骨系与毒素法术，每等级再提高20%",
+            "通关的恐惧阶会按传送点提供的每个选项各开启一道标有幕名的红色传送门，因此第四幕与第五幕也能经由传送门前往",
+            "本职业尚未学习的技能通过“+N 技能”获得时，现在会和《暗黑破坏神 II》一样，以你已学习的点数计算伤害协同加成",
+            "围城中，更快速施法恩赐卡片的百分比不再显示一长串小数",
+            "在较旧的 Mac 上，桌面版现在会使用显卡，游戏不再卡顿，英雄的颜色也不再发白"
+          ],
+          "en": [
+            "AUTO SWAP, off by default in GAME OPTIONS, swaps your hero to set II to cast its gear's lasting skills, like Battle Orders and golems",
+            "Your Frost Grump can hold a second one-handed axe, mace or club in his left hand, and his blows alternate between the two",
+            "In the desktop app's menu, Font loads a font file of your own, and the game draws its text in it (D2's font puts it back)",
+            "An item whose tempers doubled can go to the Hellforge again once you Clean it and temper it back to its cap",
+            "Items you Cleaned after their tempers doubled can go to the Hellforge again too",
+            "Items no longer say Hellforge Failed in red after a failed Hellforge, as they can try again at their cap",
+            "On Windows the desktop app no longer stops at the end of extracting the game files, nor loses them when that last step is cut short",
+            "Clicking the lower half of a portal at a run's end now opens it, where it went to an item lying below it",
+            "Clicking a portal twice at a run's end no longer walks your hero past it instead of going through",
+            "An online Hardcore hero who dies now leaves a grave in the camp's graveyard, where one who never reached the Terror tiers left none",
+            "Your hero's fast online runs that bring back a lot of gold, such as a Barbarian's, are no longer refused",
+            "The mana globe shows big numbers as the life globe does, as 20.36k rather than 20359",
+            "Charsi's Forge no longer covers your essence count with the message over the anvil",
+            "Rings and amulets no longer sit off-centre in their slots on your mercenary's panel and in your inventory",
+            "Text in your own font, or in the font standing in for D2's missing ones, no longer shows stray marks over letters",
+            "Your Necromancer's Bone Wall and Lower Resist multiply your bone and poison spells, 20% more a level, as Skeleton Mastery does your summons",
+            "A cleared Terror tier opens a red portal for each of the waypoint's offers, named by act, so Act IV and V come by portal too",
+            "A \"+N to a skill\" of your own class that you haven't learned now takes its damage synergies from your learned points, as in Diablo II",
+            "In The Siege, a Faster Cast Rate boon card no longer shows its percent with a long tail of decimals",
+            "On older Macs the desktop app now uses the graphics card, so the game no longer stutters or draws heroes washed out"
+          ],
+          "ja": [
+            "「武器自動切替」（「ゲーム設定」で初期設定はオフ）が、英雄を武器セットIIに切り替えて、その装備の鼓舞やゴーレムのような持続スキルを使うようになりました",
+            "霜の偏屈者が左手にもう1本の片手斧、メイス、クラブを持てるようになり、2つの武器で交互に攻撃します",
+            "デスクトップ版のメニューの「フォント」で自分のフォントファイルを読み込むと、ゲームの文字がそのフォントで表示されるようになりました（D2のフォントで元に戻せます）",
+            "鍛錬が倍になったアイテムも、初期化して上限まで鍛錬し直せば、再び地獄の炉を使えるようになりました",
+            "鍛錬が倍になった後にすでに初期化したアイテムも、再び地獄の炉を使えます",
+            "地獄の炉に失敗したアイテムに、赤字で「地獄の炉に失敗」と表示されなくなりました。上限に達すれば再挑戦できるためです",
+            "Windowsで、デスクトップ版がゲームファイルの抽出の最後で止まらなくなり、最後の手順が途中で中断されてもファイルを失わなくなりました",
+            "ラン終了時にポータルの下半分をクリックすると、その下に落ちているアイテムではなくポータルが開くようになりました",
+            "ラン終了時にポータルを2回クリックしても、英雄がポータルを通り過ぎずに中へ入るようになりました",
+            "オンラインのハードコアの英雄が倒れると、野営地の墓地に墓が残るようになりました。以前は恐怖の段階に達していない英雄の墓は残りませんでした",
+            "バーバリアンのように、短時間で大量のゴールドを持ち帰るオンラインのランが拒否されなくなりました",
+            "マナ球がライフ球と同じく大きな数値を省略して表示するようになりました。20359 ではなく 20.36k のように表示されます",
+            "チャルシの炉で、金床の上のメッセージがエッセンスの所持数を隠さなくなりました",
+            "傭兵画面と所持品で、指輪とアミュレットが枠の中央からずれて表示されなくなりました",
+            "自分のフォントや、D2のフォントがないときの代わりのフォントで表示される文字の上に、余計な記号が出なくなりました",
+            "ネクロマンサーのボーンウォールと耐性低下が、スケルトンマスターが召喚物にするのと同じく、骨と毒の呪文を乗算で強化するようになりました。レベルごとに20%上昇します",
+            "クリアした恐怖の段階で、ウェイポイントの行き先ごとに章の名前がついた赤いポータルが開くようになり、第4章と第5章にもポータルで行けます",
+            "未習得の自クラスのスキルを「+N スキル」で得た場合、『ディアブロ II』と同じく、習得済みのポイントからダメージのシナジーを得るようになりました",
+            "包囲戦で、スキル発動速度の恩恵カードのパーセントが長い小数で表示されなくなりました",
+            "古いMacで、デスクトップ版がグラフィックカードを使うようになり、ゲームがカクついたり英雄の色が薄く表示されたりしなくなりました"
+          ],
+          "de": [
+            "AUTO-WECHSEL, in EINSTELLUNGEN standardmäßig aus, wechselt deinen Helden auf Satz II, um die anhaltenden Fertigkeiten seiner Ausrüstung wie Kampfbefehle und Golems zu wirken",
+            "Dein Frostgrantler kann eine zweite einhändige Axt, einen Streitkolben oder eine Keule in der linken Hand halten, und seine Schläge wechseln zwischen beiden",
+            "Im Menü der Desktop-App lädt Schriftart eine eigene Schriftdatei, und das Spiel zeigt seinen Text darin an (die Schriftart von D2 stellt sie wieder her)",
+            "Ein Gegenstand mit verdoppelten Härtungen kann wieder in die Höllenschmiede, sobald du ihn reinigst und wieder bis zu seiner Obergrenze härtest",
+            "Gegenstände, die du nach dem Verdoppeln ihrer Härtungen gereinigt hast, können ebenfalls wieder in die Höllenschmiede",
+            "Gegenstände zeigen nach einer gescheiterten Höllenschmiede nicht mehr rot Höllenschmiede fehlgeschlagen an, da sie es an ihrer Obergrenze erneut versuchen können",
+            "Unter Windows bleibt die Desktop-App am Ende des Extrahierens der Spieldateien nicht mehr stehen und verliert sie nicht mehr, wenn dieser letzte Schritt abgebrochen wird",
+            "Ein Klick auf die untere Hälfte eines Portals am Ende eines Durchgangs öffnet es jetzt, statt einen darunter liegenden Gegenstand anzuwählen",
+            "Ein doppelter Klick auf ein Portal am Ende eines Durchgangs lässt deinen Helden nicht mehr daran vorbeilaufen, statt hindurchzugehen",
+            "Ein Online-Hardcore-Held, der stirbt, hinterlässt jetzt ein Grab auf dem Friedhof des Lagers; wer nie die Schreckensstufen erreicht hatte, hinterließ bisher keins",
+            "Schnelle Online-Durchgänge deines Helden, die viel Gold einbringen, etwa die eines Barbaren, werden nicht mehr abgelehnt",
+            "Die Manakugel zeigt große Zahlen wie die Lebenskugel an, als 20,36k statt 20359",
+            "In Charsis Schmiede verdeckt die Meldung über dem Amboss nicht mehr die Anzahl deiner Essenzen",
+            "Ringe und Amulette sitzen im Söldnerfenster und in deinem Inventar nicht mehr außermittig in ihren Plätzen",
+            "Text in deiner eigenen Schriftart oder in der Ersatzschrift für fehlende Schriftarten von D2 zeigt keine verirrten Zeichen mehr über Buchstaben",
+            "Knochenwand und Widerstandsschwund deines Totenbeschwörers multiplizieren jetzt deine Knochen- und Giftzauber, 20% mehr pro Stufe, wie Skelettbeherrschung deine Beschwörungen",
+            "Eine abgeschlossene Schreckensstufe öffnet für jedes Angebot des Wegpunkts ein rotes Portal, nach Akt benannt, sodass auch Akt IV und V per Portal erreichbar sind",
+            "Ein \"+N auf eine Fertigkeit\" deiner eigenen Klasse, die du nicht erlernt hast, bezieht seine Schadenssynergien jetzt wie in Diablo II aus deinen erlernten Punkten",
+            "In der Belagerung zeigt eine Segenskarte für Zauberrate ihren Prozentwert nicht mehr mit einer langen Reihe von Nachkommastellen",
+            "Auf älteren Macs nutzt die Desktop-App jetzt die Grafikkarte, sodass das Spiel nicht mehr ruckelt und Helden nicht mehr blass darstellt"
+          ],
+          "fr": [
+            "CHANGEMENT AUTO, désactivé par défaut dans PARAMÈTRES, fait passer votre héros au jeu II pour lancer les compétences durables de son équipement, comme Ordres de combat et les golems",
+            "Votre Grincheux du givre peut tenir une deuxième hache, masse ou massue à une main dans sa main gauche, et ses coups alternent entre les deux",
+            "Dans le menu de l’application de bureau, Police charge un fichier de police de votre choix, et le jeu affiche son texte avec (la police de D2 rétablit l’affichage)",
+            "Un objet dont les trempes ont doublé peut repasser à la Forge des Enfers une fois que vous l’avez nettoyé puis retrempé jusqu’à son plafond",
+            "Les objets que vous avez nettoyés après que leurs trempes ont doublé peuvent aussi repasser à la Forge des Enfers",
+            "Les objets n’affichent plus Échec de la Forge des Enfers en rouge après un échec, puisqu’ils peuvent réessayer à leur plafond",
+            "Sous Windows, l’application de bureau ne s’arrête plus à la fin de l’extraction des fichiers du jeu, et ne les perd plus si cette dernière étape est interrompue",
+            "Cliquer sur la moitié inférieure d’un portail en fin de partie l’ouvre désormais, alors que le clic allait à un objet posé en dessous",
+            "Cliquer deux fois sur un portail en fin de partie ne fait plus passer votre héros à côté au lieu de le traverser",
+            "Un héros Extrême en ligne qui meurt laisse désormais une tombe dans le cimetière du camp, alors que celui qui n’avait jamais atteint les paliers de Terreur n’en laissait pas",
+            "Les parties en ligne rapides de votre héros qui rapportent beaucoup d’or, comme celles d’un Barbare, ne sont plus refusées",
+            "Le globe de mana affiche les grands nombres comme l’orbe de vie, soit 20,36k au lieu de 20359",
+            "À la Forge de Charsi, le message au-dessus de l’enclume ne cache plus votre nombre d’essences",
+            "Les anneaux et amulettes ne sont plus décentrés dans leurs emplacements sur le panneau du mercenaire et dans votre inventaire",
+            "Le texte dans votre propre police, ou dans celle qui remplace les polices manquantes de D2, n’affiche plus de marques parasites au-dessus des lettres",
+            "Mur d’os et Résistance moindre de votre Nécromancien multiplient désormais vos sorts d’os et de poison, 20% de plus par niveau, comme Maîtrise des squelettes le fait pour vos invocations",
+            "Un palier de Terreur terminé ouvre un portail rouge pour chaque destination proposée par le relais, nommé d’après son acte : les Actes IV et V sont donc aussi accessibles par portail",
+            "Un « +N à une compétence » de votre classe que vous n’avez pas apprise tire désormais ses synergies de dégâts de vos points appris, comme dans Diablo II",
+            "Dans le Siège, une carte de faveur de Vit. des sorts n’affiche plus son pourcentage avec une longue suite de décimales",
+            "Sur les Mac plus anciens, l’application de bureau utilise désormais la carte graphique : le jeu ne saccade plus et n’affiche plus les héros délavés"
+          ],
+          "ru": [
+            "АВТОСМЕНА, по умолчанию выключенная в НАСТРОЙКАХ ИГРЫ, переключает героя на комплект II, чтобы применить длительные умения его снаряжения, например \"Боевые приказы\" и големов",
+            "Ваш Морозный ворчун может держать в левой руке второй одноручный топор, булаву или дубину и бьет ими поочередно",
+            "В меню настольного приложения пункт \"Шрифт\" загружает ваш собственный файл шрифта, и игра выводит им текст (шрифт D2 возвращает все как было)",
+            "Предмет с удвоенными закалками снова может пройти через Адскую кузню, если очистить его и закалить заново до предела",
+            "Предметы, которые вы очистили после удвоения закалок, тоже снова могут пройти через Адскую кузню",
+            "После неудачи в Адской кузне предметы больше не показывают красную надпись \"Провал Адской кузни\": на пределе можно попробовать снова",
+            "В Windows настольное приложение больше не останавливается в конце извлечения файлов игры и не теряет их, если этот последний шаг прерван",
+            "Щелчок по нижней половине портала в конце забега теперь открывает его, а раньше попадал по предмету, лежащему под ним",
+            "Двойной щелчок по порталу в конце забега больше не заставляет героя пройти мимо него вместо того, чтобы войти",
+            "Погибший онлайн-герой героического режима теперь оставляет могилу на кладбище лагеря, а раньше тот, кто не дошел до ступеней Ужаса, ее не оставлял",
+            "Быстрые онлайн-забеги героя, приносящие много золота, например у варвара, больше не отклоняются",
+            "Сфера маны показывает большие числа так же, как сфера здоровья: 20,36k вместо 20359",
+            "В Горне Чарси сообщение над наковальней больше не закрывает количество ваших сущностей",
+            "Кольца и амулеты больше не смещены от центра своих ячеек на панели наемника и в инвентаре",
+            "Текст вашим шрифтом или шрифтом, заменяющим отсутствующие шрифты D2, больше не показывает лишние знаки над буквами",
+            "\"Костяная стена\" и \"Снижение сопротивления\" некроманта теперь умножают ваши костяные и ядовитые заклинания, на 20% больше за уровень, как \"Мастер скелетов\" — призванных существ",
+            "Пройденная ступень Ужаса открывает красный портал для каждого варианта путевого камня с названием акта, так что в Акты IV и V тоже можно попасть через портал",
+            "\"+N к умению\" вашего класса, которое вы не изучили, теперь берет синергию урона из изученных очков, как в Diablo II",
+            "В Осаде карта дара скорости умений больше не показывает процент с длинным хвостом знаков после запятой",
+            "На старых Mac настольное приложение теперь использует видеокарту, поэтому игра больше не подтормаживает и не рисует героев блеклыми"
+          ],
+          "pl": [
+            "AUTO-ZAMIANA, domyślnie wyłączona w ustawieniach GRA, przełącza bohatera na zestaw II, aby rzucić trwałe umiejętności jego wyposażenia, takie jak Rozkazy i golemy",
+            "Twój Mroźny Zrzęda może trzymać w lewej ręce drugi jednoręczny topór, buławę lub maczugę, a jego ciosy padają na zmianę z obu",
+            "W menu aplikacji na komputer opcja Czcionka wczytuje własny plik czcionki, a gra wyświetla nią tekst (czcionka D2 przywraca poprzedni wygląd)",
+            "Przedmiot z podwojonymi hartowaniami może znów trafić do Piekielnej Kuźni, gdy go oczyścisz i zahartujesz ponownie do limitu",
+            "Przedmioty oczyszczone po podwojeniu hartowań również mogą znów trafić do Piekielnej Kuźni",
+            "Po nieudanej Piekielnej Kuźni przedmioty nie pokazują już na czerwono Nieudana Piekielna Kuźnia, bo mogą spróbować ponownie po osiągnięciu limitu",
+            "W systemie Windows aplikacja na komputer nie zatrzymuje się już na końcu wypakowywania plików gry i nie traci ich, gdy ten ostatni krok zostanie przerwany",
+            "Kliknięcie dolnej połowy portalu na końcu podejścia teraz go otwiera, a wcześniej trafiało w przedmiot leżący pod nim",
+            "Dwukrotne kliknięcie portalu na końcu podejścia nie sprawia już, że bohater przechodzi obok niego zamiast przez niego",
+            "Bohater online w trybie Hardkor, który zginie, zostawia teraz grób na cmentarzu obozu, a wcześniej ten, kto nie dotarł do stopni Grozy, nie zostawiał go",
+            "Szybkie podejścia online twojego bohatera, które przynoszą dużo złota, np. Barbarzyńcy, nie są już odrzucane",
+            "Kula many pokazuje duże liczby tak jak kula zdrowia, jako 20,36k zamiast 20359",
+            "W Kuźni Charsi komunikat nad kowadłem nie zasłania już liczby twoich esencji",
+            "Pierścienie i amulety nie są już przesunięte względem środka swoich miejsc w panelu najemnika i w ekwipunku",
+            "Tekst we własnej czcionce lub w czcionce zastępującej brakujące czcionki D2 nie pokazuje już zbędnych znaków nad literami",
+            "Ściana z Kości i Zmniejszenie Odporności twojego Nekromanty mnożą teraz zaklęcia kości i trucizny, o 20% więcej na poziom, tak jak Mistrzostwo we Władaniu Szkieletami przywołańców",
+            "Ukończony stopień Grozy otwiera czerwony portal dla każdej propozycji punktu nawigacyjnego, nazwany od aktu, więc do Aktów IV i V też można dostać się portalem",
+            "\"+N do umiejętności\" twojej klasy, której nie znasz, czerpie teraz synergie obrażeń z twoich wyuczonych punktów, jak w Diablo II",
+            "W Oblężeniu karta daru szybkości rzucania czarów nie pokazuje już procentu z długim ogonem miejsc po przecinku",
+            "Na starszych Macach aplikacja na komputer korzysta teraz z karty graficznej, więc gra już się nie zacina i nie rysuje bohaterów wyblakłych"
+          ]
+        }
+      }
+    },
+    {
       "version": "20261207-1116",
       "date": "2026-12-07",
       "kind": "game-fix",
@@ -9222,84 +9482,6 @@
           "status": "available",
           "entries": 13070,
           "added": 7,
-          "changed": 0,
-          "removed": 0
-        }
-      ]
-    },
-    {
-      "version": "20261027-2249",
-      "date": "2026-10-27",
-      "kind": "launcher",
-      "announce": false,
-      "summary": {
-        "zh-TW": "啟動器 1.0.0 正式推出；七種語言都是正式版",
-        "zh-CN": "启动器 1.0.0 正式推出；七种语言都是正式版",
-        "en": "Launcher 1.0.0 released; all seven languages are now final",
-        "ja": "ランチャー 1.0.0 をリリース。7 言語すべてが正式版になりました",
-        "de": "Launcher 1.0.0 veröffentlicht; alle sieben Sprachen sind jetzt final",
-        "fr": "Lanceur 1.0.0 disponible ; les sept langues sont désormais finales",
-        "ru": "Вышел лаунчер 1.0.0; все семь языков теперь в финальной версии",
-        "pl": "Wydano launcher 1.0.0; wszystkie siedem języków ma już wersję finalną"
-      },
-      "game": {
-        "desktop": "2026.1027.2"
-      },
-      "launcher": "1.0.0",
-      "languages": [
-        {
-          "id": "zh-TW",
-          "status": "available",
-          "entries": 12984,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "zh-CN",
-          "status": "available",
-          "entries": 12983,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ja",
-          "status": "available",
-          "entries": 12989,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "de",
-          "status": "available",
-          "entries": 13023,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "fr",
-          "status": "available",
-          "entries": 13032,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ru",
-          "status": "available",
-          "entries": 13073,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "pl",
-          "status": "available",
-          "entries": 13063,
-          "added": 0,
           "changed": 0,
           "removed": 0
         }
