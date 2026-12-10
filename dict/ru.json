@@ -15651,6 +15651,8 @@
  "AUTO SWAP, off by default in GAME OPTIONS, swaps your hero to set II to cast its gear's lasting skills, like Battle Orders and golems": "АВТОСМЕНА, по умолчанию выключенная в НАСТРОЙКАХ ИГРЫ, переключает героя на комплект II, чтобы применить длительные умения его снаряжения, например \"Боевые приказы\" и големов",
  "Clicking the lower half of a portal at a run's end now opens it, where it went to an item lying below it": "Щелчок по нижней половине портала в конце забега теперь открывает его, а раньше попадал по предмету, лежащему под ним",
  "Clicking a portal twice at a run's end no longer walks your hero past it instead of going through": "Двойной щелчок по порталу в конце забега больше не заставляет героя пройти мимо него вместо того, чтобы войти",
+ "AUTO SWAP waits at least a second after swapping back before it swaps again, so it no longer flickers between sets": "АВТОСМЕНА ждет не меньше секунды после возврата, прежде чем снова переключиться, поэтому больше не мечется между комплектами",
+ "A skill of your class from an item's \"+N\" line now counts as learned, so its modifier works and Static Field skips the 5 s wait": "Умение вашего класса из строки \"+N\" на предмете теперь считается изученным, поэтому его модификатор работает, а \"Статическое поле\" не ждет 5 с",
  "Physical Damage": "Физический урон",
  "Fires # bolts of holy light that pierce #, for # damage (double to the undead).": "Выпускает снаряды священного света ({0}): они пронзают монстров (до {1}), урон: {2} (двойной против нежити).",
  "Evolves * into *:": "{0} – {1}:",

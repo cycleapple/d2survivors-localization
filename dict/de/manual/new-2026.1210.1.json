@@ -1,0 +1,4 @@
+{
+ "AUTO SWAP waits at least a second after swapping back before it swaps again, so it no longer flickers between sets": "AUTO-WECHSEL wartet nach dem Zurückwechseln mindestens eine Sekunde, bevor er erneut wechselt, und springt so nicht mehr zwischen den Sätzen hin und her",
+ "A skill of your class from an item's \"+N\" line now counts as learned, so its modifier works and Static Field skips the 5 s wait": "Eine Fertigkeit deiner Klasse aus der \"+N\"-Zeile eines Gegenstands gilt jetzt als erlernt, ihre Variante wirkt also, und Statikfeld überspringt die Wartezeit von 5 s"
+}

@@ -1,0 +1,4 @@
+{
+ "AUTO SWAP waits at least a second after swapping back before it swaps again, so it no longer flickers between sets": "「武器自動切替」は元に戻してから少なくとも一秒待って再び切り替えるため、武器セット間で行き来し続けなくなりました",
+ "A skill of your class from an item's \"+N\" line now counts as learned, so its modifier works and Static Field skips the 5 s wait": "アイテムの「+N」の行で得た自分のクラスのスキルが習得済みとして扱われるようになり、その変化が機能し、スタティックフィールドも5秒の待ち時間なしで使われます"
+}

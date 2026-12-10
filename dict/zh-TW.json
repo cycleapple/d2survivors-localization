@@ -15232,6 +15232,8 @@
  "AUTO SWAP, off by default in GAME OPTIONS, swaps your hero to set II to cast its gear's lasting skills, like Battle Orders and golems": "「自動換武器」（在「遊戲設定」中預設關閉）會讓英雄切換到武器組 II，施放該組裝備提供的持續技能，例如戰鬥命令與魔像",
  "Clicking the lower half of a portal at a run's end now opens it, where it went to an item lying below it": "一局結束時，點擊傳送門的下半部現在會開啟傳送門，以前會點到傳送門下方的物品",
  "Clicking a portal twice at a run's end no longer walks your hero past it instead of going through": "一局結束時連續點擊傳送門兩次，英雄不再走過傳送門而沒有進入",
+ "AUTO SWAP waits at least a second after swapping back before it swaps again, so it no longer flickers between sets": "「自動換武器」換回後至少會等一秒才再次切換，不再於武器組之間來回閃換",
+ "A skill of your class from an item's \"+N\" line now counts as learned, so its modifier works and Static Field skips the 5 s wait": "物品上的「+N」屬性給予的本職業技能，現在會視為已學會，因此其變體會生效，靜電力場也不必再等待 5 秒",
  "Physical Damage": "物理傷害",
  "Sold by the Amazon": "由亞馬遜出售",
  "Back to the Amazon": "歸還給亞馬遜",

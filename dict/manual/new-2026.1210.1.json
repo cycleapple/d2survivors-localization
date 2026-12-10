@@ -1,0 +1,4 @@
+{
+ "AUTO SWAP waits at least a second after swapping back before it swaps again, so it no longer flickers between sets": "「自動換武器」換回後至少會等一秒才再次切換，不再於武器組之間來回閃換",
+ "A skill of your class from an item's \"+N\" line now counts as learned, so its modifier works and Static Field skips the 5 s wait": "物品上的「+N」屬性給予的本職業技能，現在會視為已學會，因此其變體會生效，靜電力場也不必再等待 5 秒"
+}

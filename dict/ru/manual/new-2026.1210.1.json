@@ -1,0 +1,4 @@
+{
+ "AUTO SWAP waits at least a second after swapping back before it swaps again, so it no longer flickers between sets": "АВТОСМЕНА ждет не меньше секунды после возврата, прежде чем снова переключиться, поэтому больше не мечется между комплектами",
+ "A skill of your class from an item's \"+N\" line now counts as learned, so its modifier works and Static Field skips the 5 s wait": "Умение вашего класса из строки \"+N\" на предмете теперь считается изученным, поэтому его модификатор работает, а \"Статическое поле\" не ждет 5 с"
+}
