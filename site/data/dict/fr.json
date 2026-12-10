@@ -15645,6 +15645,8 @@
  "AUTO SWAP, off by default in GAME OPTIONS, swaps your hero to set II to cast its gear's lasting skills, like Battle Orders and golems": "CHANGEMENT AUTO, désactivé par défaut dans PARAMÈTRES, fait passer votre héros au jeu II pour lancer les compétences durables de son équipement, comme Ordres de combat et les golems",
  "Clicking the lower half of a portal at a run's end now opens it, where it went to an item lying below it": "Cliquer sur la moitié inférieure d’un portail en fin de partie l’ouvre désormais, alors que le clic allait à un objet posé en dessous",
  "Clicking a portal twice at a run's end no longer walks your hero past it instead of going through": "Cliquer deux fois sur un portail en fin de partie ne fait plus passer votre héros à côté au lieu de le traverser",
+ "AUTO SWAP waits at least a second after swapping back before it swaps again, so it no longer flickers between sets": "CHANGEMENT AUTO attend au moins une seconde après être revenu avant de changer à nouveau, il n’alterne donc plus sans cesse entre les jeux",
+ "A skill of your class from an item's \"+N\" line now counts as learned, so its modifier works and Static Field skips the 5 s wait": "Une compétence de votre classe obtenue par la ligne \"+N\" d’un objet compte désormais comme apprise : sa variante fonctionne et Champ électrostatique n’attend plus 5 s",
  "Physical Damage": "Dégâts physiques",
  "Fires # bolts of holy light that pierce #, for # damage (double to the undead).": "Lance {0} traits de lumière sacrée qui transpercent {1} monstre(s) et infligent {2} points de dégâts (doublés contre les morts-vivants).",
  "Evolves * into *:": "Fait évoluer {0} en {1} :",

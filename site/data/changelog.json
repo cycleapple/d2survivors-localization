@@ -2,6 +2,122 @@
   "schema": 1,
   "entries": [
     {
+      "version": "20261210-1013",
+      "date": "2026-12-10",
+      "kind": "game-fix",
+      "announce": true,
+      "summary": {
+        "zh-TW": "已支援桌面版遊戲 2026.1210.1",
+        "zh-CN": "已支持桌面版游戏 2026.1210.1",
+        "en": "Now supports desktop game 2026.1210.1",
+        "ja": "デスクトップ版ゲーム 2026.1210.1 に対応しました",
+        "de": "Unterstützt jetzt die Desktop-Version 2026.1210.1 des Spiels",
+        "fr": "Prend désormais en charge la version bureau 2026.1210.1 du jeu",
+        "ru": "Добавлена поддержка настольной версии игры 2026.1210.1",
+        "pl": "Obsługa wersji gry na komputer 2026.1210.1"
+      },
+      "game": {
+        "desktop": "2026.1210.1"
+      },
+      "launcher": "1.0.9",
+      "languages": [
+        {
+          "id": "zh-TW",
+          "status": "available",
+          "entries": 15416,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "zh-CN",
+          "status": "available",
+          "entries": 15415,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ja",
+          "status": "available",
+          "entries": 15421,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "de",
+          "status": "available",
+          "entries": 15455,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "fr",
+          "status": "available",
+          "entries": 15464,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ru",
+          "status": "available",
+          "entries": 15503,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "pl",
+          "status": "available",
+          "entries": 15493,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        }
+      ],
+      "gameNotes": {
+        "version": "2026.1210.1",
+        "at": "2026-12-10T07:55:45.407Z",
+        "lines": {
+          "zh-TW": [
+            "「自動換武器」換回後至少會等一秒才再次切換，不再於武器組之間來回閃換",
+            "物品上的「+N」屬性給予的本職業技能，現在會視為已學會，因此其變體會生效，靜電力場也不必再等待 5 秒"
+          ],
+          "zh-CN": [
+            "“自动切换武器”换回后至少会等一秒才再次切换，不再在武器组之间来回闪换",
+            "物品上的“+N”属性给予的本职业技能，现在会视为已学会，因此其变体会生效，静电场也不必再等待 5 秒"
+          ],
+          "en": [
+            "AUTO SWAP waits at least a second after swapping back before it swaps again, so it no longer flickers between sets",
+            "A skill of your class from an item's \"+N\" line now counts as learned, so its modifier works and Static Field skips the 5 s wait"
+          ],
+          "ja": [
+            "「武器自動切替」は元に戻してから少なくとも一秒待って再び切り替えるため、武器セット間で行き来し続けなくなりました",
+            "アイテムの「+N」の行で得た自分のクラスのスキルが習得済みとして扱われるようになり、その変化が機能し、スタティックフィールドも5秒の待ち時間なしで使われます"
+          ],
+          "de": [
+            "AUTO-WECHSEL wartet nach dem Zurückwechseln mindestens eine Sekunde, bevor er erneut wechselt, und springt so nicht mehr zwischen den Sätzen hin und her",
+            "Eine Fertigkeit deiner Klasse aus der \"+N\"-Zeile eines Gegenstands gilt jetzt als erlernt, ihre Variante wirkt also, und Statikfeld überspringt die Wartezeit von 5 s"
+          ],
+          "fr": [
+            "CHANGEMENT AUTO attend au moins une seconde après être revenu avant de changer à nouveau, il n’alterne donc plus sans cesse entre les jeux",
+            "Une compétence de votre classe obtenue par la ligne \"+N\" d’un objet compte désormais comme apprise : sa variante fonctionne et Champ électrostatique n’attend plus 5 s"
+          ],
+          "ru": [
+            "АВТОСМЕНА ждет не меньше секунды после возврата, прежде чем снова переключиться, поэтому больше не мечется между комплектами",
+            "Умение вашего класса из строки \"+N\" на предмете теперь считается изученным, поэтому его модификатор работает, а \"Статическое поле\" не ждет 5 с"
+          ],
+          "pl": [
+            "AUTO-ZAMIANA czeka co najmniej sekundę po powrocie, zanim znów przełączy, więc nie przeskakuje już między zestawami",
+            "Umiejętność twojej klasy z linii \"+N\" przedmiotu liczy się teraz jako wyuczona, więc jej modyfikator działa, a Pole Statyczne nie czeka już 5 s"
+          ]
+        }
+      }
+    },
+    {
       "version": "20261209-1015",
       "date": "2026-12-09",
       "kind": "game-fix",
@@ -9405,84 +9521,6 @@
           "entries": 13115,
           "added": 45,
           "changed": 2,
-          "removed": 0
-        }
-      ]
-    },
-    {
-      "version": "20261028-0625",
-      "date": "2026-10-28",
-      "kind": "game-fix",
-      "announce": true,
-      "summary": {
-        "zh-TW": "已支援遊戲 2026.1027.4：修正啟動器選了翻譯卻開出英文或韓文的問題；這一版的 45 條新字串（狀態效果、阿卡拉的商店）接著補上",
-        "zh-CN": "已支持游戏 2026.1027.4：修复启动器选了翻译却打开英文或韩文的问题；这一版的 45 条新字符串（状态效果、阿卡拉的商店）随后补上",
-        "en": "Supports game 2026.1027.4: fixes the launcher opening the game in English or Korean after choosing a translation; this version's 45 new strings (status effects, Akara's shop) follow shortly",
-        "ja": "ゲーム 2026.1027.4 に対応：翻訳を選んでも英語や韓国語で起動していた問題を修正。このバージョンの新しい文字列 45 件（状態異常、アカラの店）は続けて追加します",
-        "de": "Unterstützt Spielversion 2026.1027.4: Der Launcher startet das Spiel nicht mehr auf Englisch oder Koreanisch, obwohl eine Übersetzung gewählt ist; die 45 neuen Texte dieser Version (Zustände, Akaras Laden) folgen in Kürze",
-        "fr": "Compatible avec le jeu 2026.1027.4 : le lanceur n'ouvre plus le jeu en anglais ou en coréen après le choix d'une traduction ; les 45 nouveaux textes de cette version (états, boutique d'Akara) suivent sous peu",
-        "ru": "Поддержка версии игры 2026.1027.4: лаунчер больше не запускает игру на английском или корейском после выбора перевода; 45 новых строк этой версии (состояния, лавка Акары) появятся вскоре",
-        "pl": "Obsługa wersji gry 2026.1027.4: launcher nie uruchamia już gry po angielsku lub koreańsku mimo wybranego tłumaczenia; 45 nowych tekstów tej wersji (stany, sklep Akary) pojawi się wkrótce"
-      },
-      "game": {
-        "desktop": "2026.1027.4"
-      },
-      "launcher": "1.0.0",
-      "languages": [
-        {
-          "id": "zh-TW",
-          "status": "available",
-          "entries": 12993,
-          "added": 9,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "zh-CN",
-          "status": "available",
-          "entries": 12992,
-          "added": 9,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ja",
-          "status": "available",
-          "entries": 12998,
-          "added": 9,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "de",
-          "status": "available",
-          "entries": 13032,
-          "added": 9,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "fr",
-          "status": "available",
-          "entries": 13041,
-          "added": 9,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ru",
-          "status": "available",
-          "entries": 13080,
-          "added": 7,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "pl",
-          "status": "available",
-          "entries": 13070,
-          "added": 7,
-          "changed": 0,
           "removed": 0
         }
       ]
