@@ -9092,6 +9092,7 @@
  "Unique": "Unique",
  "Rare": "Rare",
  "COPY": "Copier",
+ "Charms": "Charmes",
  "gender:Circle": "ms",
  "gender:Aegis": "fs",
  "gender:Aerin Shield": "ms",
@@ -9804,5 +9805,6 @@
  "gender:Jewel": "ms",
  "gender:JEWELS": "mp",
  "gender:Arrows": "fp",
- "gender:Bolts": "mp"
+ "gender:Bolts": "mp",
+ "gender:Charms": "mp"
 }

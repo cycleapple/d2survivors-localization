@@ -8667,6 +8667,7 @@
  "Unique": "Уникальные",
  "Rare": "Редкие",
  "COPY": "Копировать",
+ "Charms": "Обереги",
  "gender:Circle": "ms",
  "gender:Aegis": "fs",
  "gender:Aerin Shield": "ms",
@@ -9385,5 +9386,6 @@
  "gender:Jewel": "ms",
  "gender:JEWELS": "pl",
  "gender:Arrows": "pl",
- "gender:Bolts": "pl"
+ "gender:Bolts": "pl",
+ "gender:Charms": "pl"
 }
