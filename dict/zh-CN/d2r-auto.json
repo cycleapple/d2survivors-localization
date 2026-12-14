@@ -9175,5 +9175,12 @@
  "Rare": "稀有",
  "Infernal": "地狱",
  "COPY": "复制",
- "Charms": "神符"
+ "Charms": "神符",
+ "SUMMONS": "宠物",
+ "Magic charms": "魔法神符",
+ "at KEEP": "存放",
+ "sold": "出售",
+ "Filter": "筛选",
+ "NONE": "无",
+ "summons": "宠物"
 }
