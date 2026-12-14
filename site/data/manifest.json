@@ -1,20 +1,20 @@
 {
   "schema": 2,
-  "updated": "2026-12-11T16:16:04.690Z",
-  "version": "20261211-1616",
+  "updated": "2026-12-14T18:21:56.937Z",
+  "version": "20261214-1821",
   "game": {
-    "desktop": "2026.1211.1"
+    "desktop": "2026.1214.1"
   },
   "languages": [
     {
       "id": "zh-TW",
       "name": "繁體中文",
       "status": "available",
-      "entries": 15442,
+      "entries": 15540,
       "dict": {
-        "url": "dict/zh-TW.json?v=7cf007fd4154",
-        "sha256": "7cf007fd4154a29de448ef7a81ca36ea608058963d32e78e3ddc04ed181ec931",
-        "size": 1166642
+        "url": "dict/zh-TW.json?v=a45c0342aa99",
+        "sha256": "a45c0342aa993aff122ce6a9359a027524c095c4654a39a58e68e6caa776e797",
+        "size": 1176894
       },
       "desktop": {
         "menu_name": "繁體中文",
@@ -33,11 +33,11 @@
       "id": "zh-CN",
       "name": "简体中文",
       "status": "available",
-      "entries": 15441,
+      "entries": 15539,
       "dict": {
-        "url": "dict/zh-CN.json?v=fa5b015f749a",
-        "sha256": "fa5b015f749a87feab39ac5788defd391bbc9b653dbf5eda684e8ebb8e39272d",
-        "size": 1165967
+        "url": "dict/zh-CN.json?v=1e41cd8b5109",
+        "sha256": "1e41cd8b5109e2724ba633b1ab19bdfe3a6b57e7a03f17e19053b49fceac4711",
+        "size": 1176204
       },
       "desktop": {
         "menu_name": "简体中文",
@@ -55,11 +55,11 @@
       "id": "ja",
       "name": "日本語",
       "status": "available",
-      "entries": 15447,
+      "entries": 15545,
       "dict": {
-        "url": "dict/ja.json?v=2eed199af21c",
-        "sha256": "2eed199af21c3f4114f0203f1869bf047bfcbc3e34544e808824c215f2892efe",
-        "size": 1417418
+        "url": "dict/ja.json?v=644f25ec313c",
+        "sha256": "644f25ec313ca2567ea363a612af5657b5f3bb4d8dd32fa7cb908e977ee651f6",
+        "size": 1430078
       },
       "desktop": {
         "menu_name": "日本語",
@@ -77,11 +77,11 @@
       "id": "de",
       "name": "Deutsch",
       "status": "available",
-      "entries": 15481,
+      "entries": 15579,
       "dict": {
-        "url": "dict/de.json?v=a92395b7fa36",
-        "sha256": "a92395b7fa362e27e32d44da0a962abbdee4c3093bb36efd14002b34b5558d2f",
-        "size": 1289154
+        "url": "dict/de.json?v=e96255fb6729",
+        "sha256": "e96255fb6729e9a9dddbed993f25248d0aef9b605ee373771b314fce088b8de5",
+        "size": 1300852
       },
       "desktop": {
         "menu_name": "Deutsch",
@@ -101,11 +101,11 @@
       "id": "fr",
       "name": "Français",
       "status": "available",
-      "entries": 15490,
+      "entries": 15588,
       "dict": {
-        "url": "dict/fr.json?v=c4f86ae84008",
-        "sha256": "c4f86ae8400827a8607ba4ed6b97075dac3fbc5908163afe70d25cfa87924507",
-        "size": 1341083
+        "url": "dict/fr.json?v=3d2b97246a37",
+        "sha256": "3d2b97246a37234bf410f57a3fef1c73df4283ca46de4e900156ecbdf8f338a1",
+        "size": 1352768
       },
       "desktop": {
         "menu_name": "Français",
@@ -125,11 +125,11 @@
       "id": "ru",
       "name": "Русский",
       "status": "available",
-      "entries": 15529,
+      "entries": 15627,
       "dict": {
-        "url": "dict/ru.json?v=d5caea60d2db",
-        "sha256": "d5caea60d2dbe578f192cfafbf239459ccbee366999f719fa21b14f1598c5363",
-        "size": 1743558
+        "url": "dict/ru.json?v=ce3b381e08d4",
+        "sha256": "ce3b381e08d453bfdfcdcc8bde00c7ad69aef930d05d5eeec6fa9001f29a7c7b",
+        "size": 1758953
       },
       "desktop": {
         "menu_name": "Русский",
@@ -151,11 +151,11 @@
       "id": "pl",
       "name": "Polski",
       "status": "available",
-      "entries": 15519,
+      "entries": 15617,
       "dict": {
-        "url": "dict/pl.json?v=f376af1ddc63",
-        "sha256": "f376af1ddc637ad172b50946d0a1c0e9c5e850edad439b9d1eabc965bfa644db",
-        "size": 1289317
+        "url": "dict/pl.json?v=04ed268a7bbd",
+        "sha256": "04ed268a7bbd45aba588f716060da721a237d252d52ac1293946093531b2e5e9",
+        "size": 1300606
       },
       "desktop": {
         "menu_name": "Polski",
@@ -635,7 +635,7 @@
     "sha256_url": "https://github.com/cycleapple/d2survivors-localization/releases/latest/download/d2s-launcher.exe.sha256"
   },
   "changelog": {
-    "url": "changelog.json?v=d9c3c28daa30",
-    "latest": "20261211-1616"
+    "url": "changelog.json?v=b997ff440279",
+    "latest": "20261214-1821"
   }
 }
