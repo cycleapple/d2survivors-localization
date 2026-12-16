@@ -2,6 +2,114 @@
   "schema": 1,
   "entries": [
     {
+      "version": "20261216-2213",
+      "date": "2026-12-16",
+      "kind": "game-fix",
+      "announce": true,
+      "summary": {
+        "zh-TW": "已支援桌面版遊戲 2026.1216.3",
+        "zh-CN": "已支持桌面版游戏 2026.1216.3",
+        "en": "Now supports desktop game 2026.1216.3",
+        "ja": "デスクトップ版ゲーム 2026.1216.3 に対応しました",
+        "de": "Unterstützt jetzt die Desktop-Version 2026.1216.3 des Spiels",
+        "fr": "Prend désormais en charge la version bureau 2026.1216.3 du jeu",
+        "ru": "Добавлена поддержка настольной версии игры 2026.1216.3",
+        "pl": "Obsługa wersji gry na komputer 2026.1216.3"
+      },
+      "game": {
+        "desktop": "2026.1216.3"
+      },
+      "launcher": "1.0.9",
+      "languages": [
+        {
+          "id": "zh-TW",
+          "status": "available",
+          "entries": 15784,
+          "added": 1,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "zh-CN",
+          "status": "available",
+          "entries": 15783,
+          "added": 1,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ja",
+          "status": "available",
+          "entries": 15789,
+          "added": 1,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "de",
+          "status": "available",
+          "entries": 15823,
+          "added": 1,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "fr",
+          "status": "available",
+          "entries": 15832,
+          "added": 1,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ru",
+          "status": "available",
+          "entries": 15871,
+          "added": 1,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "pl",
+          "status": "available",
+          "entries": 15861,
+          "added": 1,
+          "changed": 0,
+          "removed": 0
+        }
+      ],
+      "gameNotes": {
+        "version": "2026.1216.3",
+        "at": "2026-12-16T19:48:51.839Z",
+        "lines": {
+          "zh-TW": [
+            "術士推出前取得的特大咒符、匕首和打造的物品，在使用《暗黑破壞神 II：獄火重生》遊戲檔案時重新視為合規，帶著它們的紀錄也會再次列入排名"
+          ],
+          "zh-CN": [
+            "术士推出前获得的巨型神符、匕首和打造的物品，在使用《暗黑破坏神 II：狱火重生》游戏文件时重新视为合规，带着它们的记录也会再次计入排名"
+          ],
+          "en": [
+            "Grand Charms, daggers and crafted items from before the Warlock are legit again with Diablo II: Resurrected game files, and their runs rank"
+          ],
+          "ja": [
+            "ウォーロック以前に入手した護符（大）、ダガー、製作したアイテムは、『ディアブロ II リザレクテッド』のゲームファイルで再び正規扱いになり、それらを持つランも再びランキング対象になります"
+          ],
+          "de": [
+            "Riesenzauber, Dolche und gefertigte Gegenstände aus der Zeit vor dem Hexenmeister sind mit Spieldateien von Diablo II: Resurrected wieder regulär, und Durchgänge damit werden wieder gewertet"
+          ],
+          "fr": [
+            "Les charmes majeurs, dagues et objets fabriqués d’avant le Démoniste sont de nouveau réglementaires avec les fichiers de jeu de Diablo II: Resurrected, et leurs parties figurent à nouveau au classement"
+          ],
+          "ru": [
+            "Великие обереги, кинжалы и созданные предметы, полученные до появления чернокнижника, снова считаются честными с файлами игры Diablo II: Resurrected, а забеги с ними снова попадают в рейтинг"
+          ],
+          "pl": [
+            "Wielkie Talizmany, sztylety i wytworzone przedmioty sprzed Czarnoksiężnika są znów uczciwe z plikami gry Diablo II: Resurrected, a podejścia z nimi znów trafiają do rankingu"
+          ]
+        }
+      }
+    },
+    {
       "version": "20261216-1925",
       "date": "2026-12-16",
       "kind": "game-fix",
@@ -9956,84 +10064,6 @@
           "status": "available",
           "entries": 13225,
           "added": 110,
-          "changed": 0,
-          "removed": 0
-        }
-      ]
-    },
-    {
-      "version": "20261028-0733",
-      "date": "2026-10-28",
-      "kind": "launcher",
-      "announce": false,
-      "summary": {
-        "zh-TW": "啟動器 1.0.3：修改規則改成不怕遊戲小改版的寫法，遊戲更新後更不容易失效",
-        "zh-CN": "启动器 1.0.3：修改规则改成不怕游戏小改版的写法，游戏更新后更不容易失效",
-        "en": "Launcher 1.0.3: patch rules now survive small game updates, so the translation breaks less often",
-        "ja": "ランチャー 1.0.3：パッチ規則をゲームの小さな更新に強い方式に変更し、更新後も壊れにくくなりました",
-        "de": "Launcher 1.0.3: Die Patch-Regeln überstehen jetzt kleine Spielupdates, die Übersetzung fällt seltener aus",
-        "fr": "Lanceur 1.0.3 : les règles de modification résistent désormais aux petites mises à jour du jeu",
-        "ru": "Лаунчер 1.0.3: правила изменений теперь переживают небольшие обновления игры, перевод ломается реже",
-        "pl": "Launcher 1.0.3: reguły modyfikacji są teraz odporne na drobne aktualizacje gry, tłumaczenie psuje się rzadziej"
-      },
-      "game": {
-        "desktop": "2026.1027.4"
-      },
-      "launcher": "1.0.3",
-      "languages": [
-        {
-          "id": "zh-TW",
-          "status": "available",
-          "entries": 13038,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "zh-CN",
-          "status": "available",
-          "entries": 13037,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ja",
-          "status": "available",
-          "entries": 13043,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "de",
-          "status": "available",
-          "entries": 13077,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "fr",
-          "status": "available",
-          "entries": 13086,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ru",
-          "status": "available",
-          "entries": 13125,
-          "added": 0,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "pl",
-          "status": "available",
-          "entries": 13115,
-          "added": 0,
           "changed": 0,
           "removed": 0
         }
