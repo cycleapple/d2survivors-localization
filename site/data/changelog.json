@@ -2,6 +2,122 @@
   "schema": 1,
   "entries": [
     {
+      "version": "20261217-0212",
+      "date": "2026-12-17",
+      "kind": "game-fix",
+      "announce": true,
+      "summary": {
+        "zh-TW": "已支援桌面版遊戲 2026.1217.1",
+        "zh-CN": "已支持桌面版游戏 2026.1217.1",
+        "en": "Desktop game 2026.1217.1 is now supported",
+        "ja": "デスクトップ版ゲーム 2026.1217.1 に対応しました",
+        "de": "Desktop-Spielversion 2026.1217.1 wird jetzt unterstützt",
+        "fr": "La version bureau du jeu 2026.1217.1 est désormais prise en charge",
+        "ru": "Теперь поддерживается настольная версия игры 2026.1217.1",
+        "pl": "Wersja gry na komputer 2026.1217.1 jest już obsługiwana"
+      },
+      "game": {
+        "desktop": "2026.1217.1"
+      },
+      "launcher": "1.0.9",
+      "languages": [
+        {
+          "id": "zh-TW",
+          "status": "available",
+          "entries": 15786,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "zh-CN",
+          "status": "available",
+          "entries": 15785,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ja",
+          "status": "available",
+          "entries": 15791,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "de",
+          "status": "available",
+          "entries": 15825,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "fr",
+          "status": "available",
+          "entries": 15834,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ru",
+          "status": "available",
+          "entries": 15873,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "pl",
+          "status": "available",
+          "entries": 15863,
+          "added": 2,
+          "changed": 0,
+          "removed": 0
+        }
+      ],
+      "gameNotes": {
+        "version": "2026.1217.1",
+        "at": "2026-12-17T00:07:59.682Z",
+        "lines": {
+          "zh-TW": [
+            "使用《暗黑破壞神 II：獄火重生》遊戲檔案時，地獄火炬也可能出現+3術士技能等級",
+            "現在Steam版《暗黑破壞神 II：獄火重生》也能使用術士了"
+          ],
+          "zh-CN": [
+            "使用《暗黑破坏神 II：狱火重生》游戏文件时，地狱火炬也可能出现+3术士技能等级",
+            "现在Steam版《暗黑破坏神 II：狱火重生》也能使用术士了"
+          ],
+          "en": [
+            "With Diablo II: Resurrected game files, the Hellfire Torch can roll +3 to Warlock Skill Levels too",
+            "The Warlock is now playable with the Steam version of Diablo II: Resurrected"
+          ],
+          "ja": [
+            "『ディアブロ II リザレクテッド』のゲームファイルでは、業火のたいまつに +3〈ウォーロック〉スキルレベルも付くことがあります",
+            "Steam 版『ディアブロ II リザレクテッド』でもウォーロックをプレイできるようになりました"
+          ],
+          "de": [
+            "Mit Spieldateien von Diablo II: Resurrected kann die Höllenfeuerfackel auch +3 zu Hexenmeisterfertigkeiten haben",
+            "Der Hexenmeister ist jetzt auch mit der Steam-Version von Diablo II: Resurrected spielbar"
+          ],
+          "fr": [
+            "Avec les fichiers de jeu de Diablo II: Resurrected, la Torche des flammes infernales peut aussi avoir +3 aux niv. de compétence du Démoniste",
+            "Le Démoniste est désormais jouable avec la version Steam de Diablo II: Resurrected"
+          ],
+          "ru": [
+            "С файлами игры Diablo II: Resurrected на Факеле адского пламени может выпасть и +3 к уровню умений чернокнижника",
+            "Чернокнижник теперь доступен и с версией Diablo II: Resurrected из Steam"
+          ],
+          "pl": [
+            "Z plikami gry Diablo II: Resurrected Pochodnia Piekielnego Ognia może mieć także +3 do umiejętności Czarnoksiężnika",
+            "Czarnoksiężnikiem można teraz grać także z wersją Diablo II: Resurrected ze Steam"
+          ]
+        }
+      }
+    },
+    {
       "version": "20261216-2213",
       "date": "2026-12-16",
       "kind": "game-fix",
@@ -9986,84 +10102,6 @@
           "status": "available",
           "entries": 13435,
           "added": 210,
-          "changed": 0,
-          "removed": 0
-        }
-      ]
-    },
-    {
-      "version": "20261028-1320",
-      "date": "2026-10-28",
-      "kind": "game-fix",
-      "announce": true,
-      "summary": {
-        "zh-TW": "已支援遊戲 2026.1028.1（新增 110 條翻譯）",
-        "zh-CN": "已支持游戏 2026.1028.1（新增 110 条翻译）",
-        "en": "Supports game 2026.1028.1 (110 new strings translated)",
-        "ja": "ゲーム 2026.1028.1 に対応しました（新しい文字列 110 件を翻訳）",
-        "de": "Unterstützt Spielversion 2026.1028.1 (110 neue Texte übersetzt)",
-        "fr": "Prise en charge du jeu 2026.1028.1 (110 nouveaux textes traduits)",
-        "ru": "Поддержка версии игры 2026.1028.1 (переведено 110 новых строк)",
-        "pl": "Obsługa wersji gry 2026.1028.1 (przetłumaczono 110 nowych tekstów)"
-      },
-      "game": {
-        "desktop": "2026.1028.1"
-      },
-      "launcher": "1.0.3",
-      "languages": [
-        {
-          "id": "zh-TW",
-          "status": "available",
-          "entries": 13148,
-          "added": 110,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "zh-CN",
-          "status": "available",
-          "entries": 13147,
-          "added": 110,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ja",
-          "status": "available",
-          "entries": 13153,
-          "added": 110,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "de",
-          "status": "available",
-          "entries": 13187,
-          "added": 110,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "fr",
-          "status": "available",
-          "entries": 13196,
-          "added": 110,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ru",
-          "status": "available",
-          "entries": 13235,
-          "added": 110,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "pl",
-          "status": "available",
-          "entries": 13225,
-          "added": 110,
           "changed": 0,
           "removed": 0
         }
