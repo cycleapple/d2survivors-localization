@@ -2,6 +2,130 @@
   "schema": 1,
   "entries": [
     {
+      "version": "20261217-1113",
+      "date": "2026-12-17",
+      "kind": "game-fix",
+      "announce": true,
+      "summary": {
+        "zh-TW": "已支援桌面版遊戲 2026.1217.2",
+        "zh-CN": "已支持桌面版游戏 2026.1217.2",
+        "en": "Desktop game 2026.1217.2 is now supported",
+        "ja": "デスクトップ版ゲーム 2026.1217.2 に対応しました",
+        "de": "Desktop-Spielversion 2026.1217.2 wird jetzt unterstützt",
+        "fr": "La version bureau du jeu 2026.1217.2 est désormais prise en charge",
+        "ru": "Теперь поддерживается настольная версия игры 2026.1217.2",
+        "pl": "Wersja gry na komputer 2026.1217.2 jest już obsługiwana"
+      },
+      "game": {
+        "desktop": "2026.1217.2"
+      },
+      "launcher": "1.0.9",
+      "languages": [
+        {
+          "id": "zh-TW",
+          "status": "available",
+          "entries": 15789,
+          "added": 3,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "zh-CN",
+          "status": "available",
+          "entries": 15788,
+          "added": 3,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ja",
+          "status": "available",
+          "entries": 15794,
+          "added": 3,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "de",
+          "status": "available",
+          "entries": 15828,
+          "added": 3,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "fr",
+          "status": "available",
+          "entries": 15837,
+          "added": 3,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "ru",
+          "status": "available",
+          "entries": 15876,
+          "added": 3,
+          "changed": 0,
+          "removed": 0
+        },
+        {
+          "id": "pl",
+          "status": "available",
+          "entries": 15866,
+          "added": 3,
+          "changed": 0,
+          "removed": 0
+        }
+      ],
+      "gameNotes": {
+        "version": "2026.1217.2",
+        "at": "2026-12-17T09:14:47.154Z",
+        "lines": {
+          "zh-TW": [
+            "英雄擊中時施放降低抗性的裝備，現在會詛咒被擊中的怪物及其周圍的怪物，並顯示詛咒標記",
+            "對於已被傷害加深等詛咒破除免疫的怪物，破除咒符不再降低你造成的傷害",
+            "束縛惡魔不再能束縛超級崔斯特姆的三大罪惡之源、超級迪亞布羅和工欲善其事的鐵匠"
+          ],
+          "zh-CN": [
+            "英雄击中时施放降低抗性的装备，现在会诅咒被击中的怪物及其周围的怪物，并显示诅咒标记",
+            "对于已被伤害加深等诅咒破除免疫的怪物，破除神符不再降低你造成的伤害",
+            "束缚恶魔不再能束缚超级崔斯特姆的三大魔神、超级迪亚波罗和交易的工具的铁匠"
+          ],
+          "en": [
+            "Gear that casts Lower Resist when your hero strikes now curses the monster hit and those near it, with the curse's mark shown",
+            "A Sunder Charm no longer lowers your damage to immune monsters a curse such as Amplify Damage has already broken",
+            "Bind Demon no longer binds Uber Tristram's Prime Evils, the Diablo Clone or the smiths of Tools of the Trade"
+          ],
+          "ja": [
+            "攻撃が命中したときに耐性低下を発動する装備が、命中したモンスターとその周囲に呪いをかけ、呪いのマークが表示されるようになりました",
+            "腐呪などの呪いですでに無効が破られたモンスターに対して、無効破りの護符がダメージを下げなくなりました",
+            "悪魔捕縛でウーバー・トリストラムの三大悪、ウーバー・ディアブロ、「商売道具」の鍛冶師を捕縛できなくなりました"
+          ],
+          "de": [
+            "Ausrüstung, die bei Treffern deines Helden Widerstandsschwund wirkt, verflucht jetzt das getroffene Monster und Monster in seiner Nähe, mit sichtbarer Fluchmarkierung",
+            "Ein Sunder-Zauber senkt deinen Schaden gegen immune Monster nicht mehr, wenn ein Fluch wie Verstärkter Schaden ihre Immunität bereits durchbrochen hat",
+            "Dämon binden bindet nicht mehr die Großen Übel in Über-Tristram, das Über-Diablo oder die Schmiede von \"Das richtige Werkzeug\""
+          ],
+          "fr": [
+            "L’équipement qui lance Résistance moindre quand votre héros frappe maudit désormais le monstre touché et ceux à proximité, en affichant la marque de la malédiction",
+            "Un charme de rupture ne réduit plus vos dégâts contre les monstres immunisés dont l’immunité a déjà été brisée par une malédiction comme Amplifier les dégâts",
+            "Lier un démon ne lie plus les Démons Originels d’Über Tristram, Über Diablo ni les forgerons d’Outils du métier"
+          ],
+          "ru": [
+            "Снаряжение, применяющее Снижение сопротивления при ударе героя, теперь проклинает поражённого монстра и монстров рядом с ним, показывая метку проклятия",
+            "Оберег раскола больше не снижает ваш урон по невосприимчивым монстрам, чью невосприимчивость уже сломило проклятие вроде Усиления урона",
+            "Сковать демона больше не действует на великих воплощений зла в Супер-Тристраме, Супер-Диабло и кузнецов из \"Инструментов мастера\""
+          ],
+          "pl": [
+            "Ekwipunek rzucający Zmniejszenie Odporności przy trafieniu bohatera teraz przeklina trafionego potwora i potwory obok niego, pokazując znacznik klątwy",
+            "Talizman Rozłamu nie zmniejsza już twoich obrażeń zadawanych niewrażliwym potworom, których niewrażliwość została już złamana przez klątwę taką jak Zwiększenie Obrażeń",
+            "Spętanie Demona nie działa już na trzy Pierwotne Zła w Uber Tristram, Uber Diablo ani kowali z Narzędzi pracy"
+          ]
+        }
+      }
+    },
+    {
       "version": "20261217-0212",
       "date": "2026-12-17",
       "kind": "game-fix",
@@ -10024,84 +10148,6 @@
           "status": "available",
           "entries": 13447,
           "added": 12,
-          "changed": 0,
-          "removed": 0
-        }
-      ]
-    },
-    {
-      "version": "20261028-2320",
-      "date": "2026-10-28",
-      "kind": "game-fix",
-      "announce": true,
-      "summary": {
-        "zh-TW": "已支援遊戲 2026.1028.2",
-        "zh-CN": "已支持游戏 2026.1028.2",
-        "en": "Now supports game version 2026.1028.2",
-        "ja": "ゲーム 2026.1028.2 に対応しました",
-        "de": "Unterstützt jetzt Spielversion 2026.1028.2",
-        "fr": "Prise en charge de la version 2026.1028.2 du jeu",
-        "ru": "Поддерживается версия игры 2026.1028.2",
-        "pl": "Obsługuje teraz wersję gry 2026.1028.2"
-      },
-      "game": {
-        "desktop": "2026.1028.2"
-      },
-      "launcher": "1.0.3",
-      "languages": [
-        {
-          "id": "zh-TW",
-          "status": "available",
-          "entries": 13358,
-          "added": 210,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "zh-CN",
-          "status": "available",
-          "entries": 13357,
-          "added": 210,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ja",
-          "status": "available",
-          "entries": 13363,
-          "added": 210,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "de",
-          "status": "available",
-          "entries": 13397,
-          "added": 210,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "fr",
-          "status": "available",
-          "entries": 13406,
-          "added": 210,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "ru",
-          "status": "available",
-          "entries": 13445,
-          "added": 210,
-          "changed": 0,
-          "removed": 0
-        },
-        {
-          "id": "pl",
-          "status": "available",
-          "entries": 13435,
-          "added": 210,
           "changed": 0,
           "removed": 0
         }
