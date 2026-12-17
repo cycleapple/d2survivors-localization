@@ -1,0 +1,5 @@
+{
+ "Gear that casts Lower Resist when your hero strikes now curses the monster hit and those near it, with the curse's mark shown": "攻撃が命中したときに耐性低下を発動する装備が、命中したモンスターとその周囲に呪いをかけ、呪いのマークが表示されるようになりました",
+ "A Sunder Charm no longer lowers your damage to immune monsters a curse such as Amplify Damage has already broken": "腐呪などの呪いですでに無効が破られたモンスターに対して、無効破りの護符がダメージを下げなくなりました",
+ "Bind Demon no longer binds Uber Tristram's Prime Evils, the Diablo Clone or the smiths of Tools of the Trade": "悪魔捕縛でウーバー・トリストラムの三大悪、ウーバー・ディアブロ、「商売道具」の鍛冶師を捕縛できなくなりました"
+}
